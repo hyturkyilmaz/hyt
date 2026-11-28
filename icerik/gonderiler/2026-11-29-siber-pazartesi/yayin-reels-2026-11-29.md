@@ -6,7 +6,7 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | SİBER |
 | Yazım hatası | "Kazananlrı" (doğrusu: Kazananları) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 28 Kasım akşamı bakıldı: haber içermiyor; Siber Pazartesi 30 Kasım 2026 (22 Kasım aramasında kaynaklar 30 Kasım Pazartesi diyor). 10 gün kuralı notu hukuki görüş uyarısıyla. Metinde tek hata: Kazananlrı. |
 
 ## Açıklama
 
