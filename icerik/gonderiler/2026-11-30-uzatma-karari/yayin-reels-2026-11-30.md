@@ -6,7 +6,7 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | UZATMA |
 | Yazım hatası | "güvenni" (doğrusu: güvenini) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 29 Kasım akşamı bakıldı: haber içermiyor; uzatma ve kapanış notu hukuki görüş uyarısıyla. Metinde tek hata: güvenni. |
 
 ## Açıklama
 
