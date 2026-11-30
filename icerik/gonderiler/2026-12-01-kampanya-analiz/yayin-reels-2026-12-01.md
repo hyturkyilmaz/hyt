@@ -6,7 +6,7 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | ANALİZ |
 | Yazım hatası | "analz" (doğrusu: analiz) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 30 Kasım akşamı bakıldı: haber içermiyor; 14 günlük cayma süresi Mesafeli Sözleşmeler Yönetmeliği ile uyumlu; müşteri verisi modele gitmiyor. Metinde tek hata: analz. |
 
 ## Açıklama
 
