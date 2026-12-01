@@ -44,7 +44,7 @@ Kaynaklar: 30 günlük plan `icerik/plan/30-gun-2026-11-11.md`, 17:50 kuşağı 
 | 36 | 29 Kas | Paz | 20:50 | Siber Pazartesi'yi cumanın verisiyle kur. | SİBER | Dosya iletildi 28 Kas |
 | 37 | 30 Kas | Pzt | 20:50 | "Son gün" dedin. Uzatacak mısın? | UZATMA | Yayında (kullanıcı bildirdi) |
 | 38 | 1 Ara | Sal | 20:50 | Ciro rekor kırdı. Kâr ne durumda? | ANALİZ | Dosya iletildi 30 Kas |
-| 39 | 2 Ara | Çar | 20:50 | Kampanyanın ikinci dalgası: iadeler. | İADE | Akşam önce iletilecek |
+| 39 | 2 Ara | Çar | 20:50 | Kampanyanın ikinci dalgası: iadeler. | İADE | Dosya iletildi 1 Ara |
 | 40 | 3 Ara | Per | 08:50 | Kampanya müşteri getirdi. İkinci sipariş seni büyütür. | İKİNCİ | Akşam önce iletilecek |
 | 41 | 4 Ara | Cum | 21:20 | Hediye alan kişi tarihe bakar, indirime değil. | HEDİYE | Akşam önce iletilecek |
 | 42 | 5 Ara | Cmt | 21:20 | Sitende hâlâ 2025 yazan sayfa var mı? | GÜNCEL | Akşam önce iletilecek |

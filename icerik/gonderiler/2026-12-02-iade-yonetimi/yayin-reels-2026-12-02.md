@@ -6,7 +6,7 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | İADE |
 | Yazım hatası | "nedenlrini" (doğrusu: nedenlerini) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 1 Aralık akşamı bakıldı: haber içermiyor; 14 günlük cayma ve 14 gün içinde iade yükümlülüğü Mesafeli Sözleşmeler Yönetmeliği ile uyumlu, hukuki görüş uyarısı var. Metinde tek hata: nedenlrini. |
 
 ## Açıklama
 
