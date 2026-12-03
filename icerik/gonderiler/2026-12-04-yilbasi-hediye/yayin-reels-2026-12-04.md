@@ -6,7 +6,7 @@
 | Saat | 21:20 TRT (30 günlük plan) |
 | Anahtar kelime | HEDİYE |
 | Yazım hatası | "teslmat" (doğrusu: teslimat) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 3 Aralık akşamı bakıldı: haber içermiyor; yöntem anlatımı. Metinde tek hata: teslmat. |
 
 ## Açıklama
 
