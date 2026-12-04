@@ -6,7 +6,7 @@
 | Saat | 21:20 TRT (30 günlük plan) |
 | Anahtar kelime | GÜNCEL |
 | Yazım hatası | "güncellemyi" (doğrusu: güncellemeyi) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 4 Aralık akşamı bakıldı: haber içermiyor; yöntem anlatımı. Metinde tek hata: güncellemyi. |
 
 ## Açıklama
 
