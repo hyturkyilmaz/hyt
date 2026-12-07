@@ -6,7 +6,7 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | DERS |
 | Yazım hatası | "notlarnı" (doğrusu: notlarını) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Doğrulama | 7 Aralık akşamı bakıldı (planlanan akşam gönderimi kaçtı, geç iletildi): haber içermiyor. Metinde tek hata: notlarnı. |
 
 ## Açıklama
 

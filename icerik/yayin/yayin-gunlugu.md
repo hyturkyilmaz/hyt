@@ -48,9 +48,9 @@ Kaynaklar: 30 günlük plan `icerik/plan/30-gun-2026-11-11.md`, 17:50 kuşağı 
 | 40 | 3 Ara | Per | 08:50 | Kampanya müşteri getirdi. İkinci sipariş seni büyütür. | İKİNCİ | Dosya iletildi 2 Ara |
 | 41 | 4 Ara | Cum | 21:20 | Hediye alan kişi tarihe bakar, indirime değil. | HEDİYE | Dosya iletildi 3 Ara |
 | 42 | 5 Ara | Cmt | 21:20 | Sitende hâlâ 2025 yazan sayfa var mı? | GÜNCEL | Dosya iletildi 4 Ara |
-| 43 | 6 Ara | Paz | 20:50 | Kasım bitti. 5 ders gelecek yıla kalsın. | DERS | Akşam önce iletilecek |
-| 44 | 7 Ara | Pzt | 20:50 | 2027 bütçesini hedeften geriye kur. | HEDEF | Akşam önce iletilecek |
-| 45 | 8 Ara | Sal | 20:50 | Yeni yıla temiz verilerle gir. | ÖLÇÜM | Akşam önce iletilecek |
+| 43 | 6 Ara | Paz | 20:50 | Kasım bitti. 5 ders gelecek yıla kalsın. | DERS | Dosya iletildi 7 Ara (geç; 5 ve 6 Ara akşam gönderimleri oturum kapalıyken kaçtı) |
+| 44 | 7 Ara | Pzt | 20:50 | 2027 bütçesini hedeften geriye kur. | HEDEF | Dosya iletildi 7 Ara (geç) |
+| 45 | 8 Ara | Sal | 20:50 | Yeni yıla temiz verilerle gir. | ÖLÇÜM | Dosya iletildi 7 Ara |
 | 46 | 9 Ara | Çar | 20:50 | 2027'nin ilk 90 gününü bir saatte planla. | TAKVİM | Akşam önce iletilecek |
 | 47 | 10 Ara | Per | 08:50 | Her hafta yaptığın 3 işi AI'a devret. | RUTİN | Akşam önce iletilecek |
 

@@ -6,7 +6,8 @@
 | Saat | 20:50 TRT (30 günlük plan) |
 | Anahtar kelime | ÖLÇÜM |
 | Yazım hatası | "saklma" (doğrusu: saklama) |
-| Doğrulama | Gönderim akşamı tekrar bakılır |
+| Düzeltme | 7 Aralık: "Kasım'da aldığın Meta Pixel baz çizgisi" ifadesi paylaşılmayan 11 Kasım PIKSEL videosuna dayanıyordu; koşullu ifadeye çevrildi. |
+| Doğrulama | 7 Aralık akşamı bakıldı: GA4 olay verisi saklama süresi 2 ay varsayılan, 14 aya çıkarılabilir, geçmişe dönük çalışmaz (Google Analytics yardım belgeleriyle bilinen ayar). Metinde tek hata: saklma. |
 
 ## Açıklama
 
@@ -15,7 +16,7 @@ Yeni yıla temiz verilerle gir. Ocak'ta yapacağın her karşılaştırma bugün
 
 Altı ayara bak. Etkinlik verisinin saklma süresi varsayılan olarak 2 ay olabilir; 14 aya çıkar, değişiklik geçmişe dönük çalışmadığı için bugün yap. Anahtar olayları sadeleştir: satın alma, form ve WhatsApp tıklaması gibi gerçekten iş getiren olaylar kalsın. AI asistanlardan gelen trafiği ayrı bir kanal grubunda topla, ofis ve ekip trafiğini filtrele, ödeme sağlayıcısının kaynak olarak görünmesini engelle.
 
-Kasım'da aldığın Meta Pixel baz çizgisini de bu bakıma ekle: platform raporu, GA4 ve panel siparişi aynı tabloda dursun. Her değişikliği tarihiyle bir günlüğe yaz; altı ay sonra "bu rakam neden değişti?" sorusunun cevabı orada olacak.
+Kampanya öncesi bir Meta Pixel baz çizgisi aldıysan onu da bu bakıma ekle: platform raporu, GA4 ve panel siparişi aynı tabloda dursun. Her değişikliği tarihiyle bir günlüğe yaz; altı ay sonra "bu rakam neden değişti?" sorusunun cevabı orada olacak.
 
 Veri temizliği kimsenin sevdiği iş değil ama yanlış veriyle verilen karar çok daha pahalı.
 
