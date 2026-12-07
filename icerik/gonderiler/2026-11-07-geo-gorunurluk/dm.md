@@ -14,11 +14,11 @@ Anahtar kelime varyantları: `GEO`, `geo`, `Geo`
 > Selam, ben Hasan Yasin 👋
 >
 > İstediğin "AI Görünürlük Ölçüm Tablosu" burada:
-> 👉 [lead bağlantısı]?utm_source=instagram&utm_medium=dm&utm_campaign=geo_2026-11-07
+> 👉 https://drive.google.com/file/d/1vR3R6ZwbVSLx7Xh4rEB9G2Mrdck7Wq8G/view
 >
 > Bir de WhatsApp Topluluğumuz var. E-ticaret, AI, reklam ve SEO için ayrı gruplar açtık; ilgilendiğin gruba girip soru sorabilirsin:
 > 👉 https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh
 >
-> Takıldığın yer olursa buradan yaz, bakarım.
+> Bunu kendi işine uygulamak istersen bu mesaja "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini göndereyim.
 
 Kurulum: `icerik/dm-akisi/ajan-dm-akisi.md` (Meta Business Suite veya ManyChat). DM'de kişisel veri istenmez.

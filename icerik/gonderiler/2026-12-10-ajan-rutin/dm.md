@@ -14,11 +14,11 @@ Anahtar kelime varyantları: `RUTİN`, `ruti̇n`, `Ruti̇n`, `RUTIN`
 > Selam, ben Hasan Yasin 👋
 >
 > İstediğin "Haftalık Rutin Prompt Seti" burada:
-> 👉 [lead bağlantısı]?utm_source=instagram&utm_medium=dm&utm_campaign=ruti̇n_2026-12-10
+> 👉 https://drive.google.com/file/d/1ZpmJa7-UtDZV1QDaJSsulkCKgMNdmpDJ/view
 >
 > Bir de WhatsApp Topluluğumuz var. E-ticaret, AI, reklam ve SEO için ayrı gruplar açtık; ilgilendiğin gruba girip soru sorabilirsin:
 > 👉 https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh
 >
-> Takıldığın yer olursa buradan yaz, bakarım.
+> Bunu kendi işine uygulamak istersen bu mesaja "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini göndereyim.
 
 Kurulum: `icerik/dm-akisi/ajan-dm-akisi.md` (Meta Business Suite veya ManyChat). DM'de kişisel veri istenmez.

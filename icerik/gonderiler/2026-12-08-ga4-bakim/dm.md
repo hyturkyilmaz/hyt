@@ -14,11 +14,11 @@ Anahtar kelime varyantları: `ÖLÇÜM`, `ölçüm`, `Ölçüm`, `OLCUM`
 > Selam, ben Hasan Yasin 👋
 >
 > İstediğin "GA4 Yıl Sonu Bakımı" burada:
-> 👉 [lead bağlantısı]?utm_source=instagram&utm_medium=dm&utm_campaign=ölçüm_2026-12-08
+> 👉 https://drive.google.com/file/d/1bq-lrtnY59vdyn-7oXRhZ4LfdTUzLjzc/view
 >
 > Bir de WhatsApp Topluluğumuz var. E-ticaret, AI, reklam ve SEO için ayrı gruplar açtık; ilgilendiğin gruba girip soru sorabilirsin:
 > 👉 https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh
 >
-> Takıldığın yer olursa buradan yaz, bakarım.
+> Bunu kendi işine uygulamak istersen bu mesaja "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini göndereyim.
 
 Kurulum: `icerik/dm-akisi/ajan-dm-akisi.md` (Meta Business Suite veya ManyChat). DM'de kişisel veri istenmez.

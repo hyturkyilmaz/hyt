@@ -18,11 +18,11 @@ Toplam yaklaşık 40 saniye. **Satırların arasında 1 saniye dur.** Her satır
 > Selam, ben Hasan Yasin 👋
 >
 > İstediğin "GA4 yıl sonu bakım listesi" burada:
-> 👉 [liste bağlantısı]?utm_source=instagram&utm_medium=dm&utm_campaign=olcum_2026-12-08
+> 👉 https://drive.google.com/file/d/1bq-lrtnY59vdyn-7oXRhZ4LfdTUzLjzc/view
 >
 > 6 ayarın 3'ü bugün yapılır, 30 dakika sürer.
 >
-> Kendi hesabına birlikte bakmak istersen bu mesaja "görüşme" yaz, uygun saatleri göndereyim.
+> Kendi hesabına birlikte bakmak istersen bu mesaja "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini göndereyim.
 > Soruların için WhatsApp Topluluğu: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh
 
 DM'de kişisel veri istenmez. Görüşme isteyenle konuşma DM'de sürer; iletişim bilgisi gerekiyorsa sitedeki KVKK aydınlatmalı form kullanılır.

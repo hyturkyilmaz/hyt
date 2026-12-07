@@ -14,11 +14,11 @@ Anahtar kelime varyantları: `INDEKS`, `indeks`, `Indeks`
 > Selam, ben Hasan Yasin 👋
 >
 > İstediğin "Haftalık Dizin Kontrolü" burada:
-> 👉 [lead bağlantısı]?utm_source=instagram&utm_medium=dm&utm_campaign=indeks_2026-10-17
+> 👉 https://drive.google.com/file/d/1RvkKi0aRAJC2KWaK4HrWOO-XA-ILG2Me/view
 >
 > Bir de WhatsApp Topluluğumuz var. E-ticaret, AI, reklam ve SEO için ayrı gruplar açtık; ilgilendiğin gruba girip soru sorabilirsin:
 > 👉 https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh
 >
-> Takıldığın yer olursa buradan yaz, bakarım.
+> Bunu kendi işine uygulamak istersen bu mesaja "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini göndereyim.
 
 Kurulum: `icerik/dm-akisi/ajan-dm-akisi.md` (Meta Business Suite veya ManyChat). DM'de kişisel veri istenmez.
