@@ -35,3 +35,5 @@ Hasan Yasin Türkyılmaz (hyturkyilmaz.com) için içerik ve otomasyon deposu.
 - Bulut oturumunda instagram.com, hyturkyilmaz.com, huggingface.co kapalı olabilir.
 - GitHub push 403 → kullanıcı claude.ai/connect-github ile bağlantıyı yeniler.
 - Drive ses hattı: `MyDrive/Claude/Projects/hyt growth/video-klon/` (ref, senaryo, cikti, yuz).
+- Kendi sesiyle Reels (kullanıcı isteği, 7 Aralık): kullanıcı `seslendirme-metni.md`'yi okur, satır arası 1 sn durur, kaydı gönderir. `icerik/araclar/ses-zamanla.py` ile bölünür (tek kelimelik "Bir/İki/Üç" duraklarında elle hizala), `build-reels.py --ses --zamanlama --altyazisiz` ile `medya/reels-kendi-sesi.mp4`. Ses satırı slayt içeriğiyle eşleşmeli.
+- Seslendirme yapısı (kullanıcı geri bildirimi, 7 Aralık): kime + ne kazanır → 3 adım (slayttaki 01-02-03 ile aynı numara) → sonuç → ne veriyorum → sonraki adım (DM'de görüşme daveti). Numaralar neyin adımı olduğu söylenerek verilir.
