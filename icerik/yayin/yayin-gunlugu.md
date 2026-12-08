@@ -51,7 +51,7 @@ Kaynaklar: 30 günlük plan `icerik/plan/30-gun-2026-11-11.md`, 17:50 kuşağı 
 | 43 | 6 Ara | Paz | 20:50 | Kasım bitti. 5 ders gelecek yıla kalsın. | DERS | Dosya iletildi 7 Ara (geç; 5 ve 6 Ara akşam gönderimleri oturum kapalıyken kaçtı) |
 | 44 | 7 Ara | Pzt | 20:50 | 2027 bütçesini hedeften geriye kur. | HEDEF | Dosya iletildi 7 Ara (geç) |
 | 45 | 8 Ara | Sal | 20:50 | Yeni yıla temiz verilerle gir. | ÖLÇÜM | Dosya iletildi 7 Ara |
-| 46 | 9 Ara | Çar | 20:50 | 2027'nin ilk 90 gününü bir saatte planla. | TAKVİM | Akşam önce iletilecek |
+| 46 | 9 Ara | Çar | 20:50 | 2027'nin ilk 90 gününü bir saatte planla. | TAKVİM | Dosya iletildi 8 Ara |
 | 47 | 10 Ara | Per | 08:50 | Her hafta yaptığın 3 işi AI'a devret. | RUTİN | Akşam önce iletilecek |
 
 ## Paylaşılmayanlar (bilgi eskidi)
