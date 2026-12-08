@@ -26,3 +26,25 @@ Yorumlara ÖLÇÜM yaz, GA4 yıl sonu bakım listesini DM'den göndereyim.
 
 #ga4 #analitik #seo #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 8 Aralık)
+
+Seslendirme v2 yapısıyla aynı: kime ve ne kazanır, 3 adım, sonuç, liste, görüşme daveti. Tek yazım hatası: "saklma" (doğrusu: saklama). v1 yukarıda duruyor.
+
+```
+E-ticaret sitende Ocak'ta "geçen yıldan iyi miyiz?" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.
+
+Videoda üç adımda gösteriyorum:
+
+1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.
+2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.
+3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.
+
+Sonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra "bu rakam neden değişti?" sorusunun cevabı orada.
+
+Yorumlara ÖLÇÜM yaz, GA4 yıl sonu bakım listesini DM'den göndereyim.
+
+Kendi hesabına birlikte bakmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#ga4 #analitik #eticaret #dijitalpazarlama
+```
