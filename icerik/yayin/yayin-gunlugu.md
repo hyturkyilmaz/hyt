@@ -52,7 +52,7 @@ Kaynaklar: 30 günlük plan `icerik/plan/30-gun-2026-11-11.md`, 17:50 kuşağı 
 | 44 | 7 Ara | Pzt | 20:50 | 2027 bütçesini hedeften geriye kur. | HEDEF | Dosya iletildi 7 Ara (geç) |
 | 45 | 8 Ara | Sal | 20:50 | Yeni yıla temiz verilerle gir. | ÖLÇÜM | Dosya iletildi 7 Ara |
 | 46 | 9 Ara | Çar | 20:50 | 2027'nin ilk 90 gününü bir saatte planla. | TAKVİM | Dosya iletildi 8 Ara |
-| 47 | 10 Ara | Per | 08:50 | Her hafta yaptığın 3 işi AI'a devret. | RUTİN | Akşam önce iletilecek |
+| 47 | 10 Ara | Per | 08:50 | Her hafta yaptığın 3 işi AI'a devret. | RUTİN | Dosya iletildi 9 Ara |
 
 ## Paylaşılmayanlar (bilgi eskidi)
 
