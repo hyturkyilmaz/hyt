@@ -1,0 +1,40 @@
+{
+ "bolumler": [
+  {
+   "id": "01",
+   "bas": 0.2,
+   "sure": 5.557
+  },
+  {
+   "id": "02",
+   "bas": 6.703,
+   "sure": 9.396
+  },
+  {
+   "id": "03",
+   "bas": 17.693,
+   "sure": 6.37
+  },
+  {
+   "id": "04",
+   "bas": 24.958,
+   "sure": 4.39
+  },
+  {
+   "id": "05",
+   "bas": 29.976,
+   "sure": 2.415
+  },
+  {
+   "id": "06",
+   "bas": 32.391,
+   "sure": 2.415
+  },
+  {
+   "id": "07",
+   "bas": 36.177,
+   "sure": 4.864
+  }
+ ],
+ "not": "Ses satırları slayt içeriğine göre eşlendi: ses 2-3 -> slayt 2, ses 4 -> slayt 3 (70/20/10), ses 5 -> slayt 4 (takvim), ses 6 -> slayt 5-6."
+}
