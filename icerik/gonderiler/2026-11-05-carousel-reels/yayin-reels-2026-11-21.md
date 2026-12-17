@@ -25,3 +25,25 @@ Yorumlara KAYDIR yaz, carousel kontrol listesini ve kapak şablonunu DM'den gön
 
 #instagram #icerikpazarlamasi #sosyalmedya #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 24 Aralık Perşembe 08:50)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "etkileşmi" (doğrusu: etkileşimi). v1 yukarıda duruyor.
+
+```
+Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.
+
+Videoda üç adımda gösteriyorum:
+
+1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.
+2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.
+3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.
+
+Sonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.
+
+Yorumlara KAYDIR yaz, carousel kontrol listesini ve kapak şablonunu DM'den göndereyim.
+
+Hesabının içerik düzenini birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama
+```

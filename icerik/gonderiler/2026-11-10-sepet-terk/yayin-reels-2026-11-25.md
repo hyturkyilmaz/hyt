@@ -25,3 +25,27 @@ Yorumlara TERK yaz, izinli sepet terk akışını ve 3 e-posta şablonunu DM'den
 
 #eticaret #emailpazarlama #kvkk #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 22 Aralık Salı 20:50)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "Hatırlatmlar" (doğrusu: Hatırlatmalar). v1 yukarıda duruyor.
+
+```
+Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.
+
+Videoda üç adımda gösteriyorum:
+
+1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.
+2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.
+3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.
+
+Göndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.
+
+Sonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.
+
+Yorumlara TERK yaz, izinli sepet terk akışını ve 3 e-posta şablonunu DM'den göndereyim.
+
+Mağazan için birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#eticaret #emailpazarlama #kvkk #dijitalpazarlama
+```

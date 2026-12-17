@@ -25,3 +25,25 @@ Yorumlara DESTEK yaz, AI destekli müşteri hizmetleri kural setini DM'den gönd
 
 #yapayzeka #musterideneyimi #claude #eticaret
 ```
+
+## Açıklama v2 (kendi sesli video için, 27 Aralık Pazar 20:50)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "müşterilrin" (doğrusu: müşterilerin). v1 yukarıda duruyor.
+
+```
+Yoğun dönemde destek yükü katlanıyorsa çözüm basit bir iş bölümü: AI yanıtı yazsın, insan göndersin. Yıl sonu siparişleri ve iadeler hızlanmadan kurmanın tam zamanı.
+
+Videoda üç adımda gösteriyorum:
+
+1. Devir kuralı: ödeme sorunu, hukuki şikâyet ve öfkeli müşteri doğrudan insana gider. Kargo, beden ve iade gibi tekrar eden sorularda AI taslak yazar.
+2. Modele kişisel veri gitmez. Ad, telefon, adres ve sipariş numarası taslaktan önce ayıklanır.
+3. Yanıt robot gibi değil, insan gibi olsun. Model yalnız hazır yanıt havuzunu kullanır; politika dışı söz vermez, tarih uydurmaz.
+
+Sonuç: müşterilrin aldığı yanıt hem hızlı hem doğru olur, ekip yalnız gerçekten insan isteyen sorulara zaman ayırır.
+
+Yorumlara DESTEK yaz, AI destekli müşteri hizmetleri kural setini DM'den göndereyim.
+
+Destek sürecini birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#musterideneyimi #yapayzeka #eticaret #claude
+```

@@ -25,3 +25,25 @@ Yorumlara METIN yaz, reklam brief şablonunu ve prompt'u DM'den göndereyim.
 
 #reklam #yapayzeka #metaads #googleads #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık Cumartesi 21:20)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "varyasyonlrı" (doğrusu: varyasyonları). v1 yukarıda duruyor.
+
+```
+AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.
+
+Videoda üç adımda gösteriyorum:
+
+1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.
+2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.
+3. Riskli ifadeyi kanıtla değiştir: "en ucuz" yerine fiyatı, "son 2 saat" yerine gerçek bitiş saatini yaz.
+
+Sonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.
+
+Yorumlara METIN yaz, beş satırlık brief şablonunu ve prompt'u DM'den göndereyim.
+
+Reklam metinlerini birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#reklam #metaads #googleads #yapayzeka
+```

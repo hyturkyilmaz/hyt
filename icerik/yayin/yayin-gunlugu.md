@@ -66,3 +66,20 @@ Kaynaklar: 30 günlük plan `icerik/plan/30-gun-2026-11-11.md`, 17:50 kuşağı 
 ## Not · 21 Kasım
 
 Kullanıcı isteğiyle teyit bekleyen 23 video ve metni yeniden iletildi: `icerik/yayin/bekleyen-videolar-2026-11-21.md` (sıra: Grup A Efsane Cuma öncesi, Grup B her zaman geçerli, Grup C planlı tarihinde). PIKSEL (#4) ve ÖZET (#12) için öneri: paylaşma, bilgi eskidi. Satır durumları kullanıcı teyidiyle güncellenecek.
+
+## Sesli eski videolar · 18-27 Aralık 2026
+
+Plan: `icerik/plan/sesli-eski-videolar-2026-12-18.md` (kullanıcı onayı 17 Aralık). Kendi sesiyle, açıklama v2, DM'de görüşme daveti.
+
+| # | Tarih | Gün | Saat | Video | Anahtar | Durum |
+|---|---|---|---|---|---|---|
+| S1 | 18 Ara | Cum | 21:20 | Ürün açıklaması prompt'u | PROMPT | Seslendirme bekleniyor |
+| S2 | 19 Ara | Cmt | 21:20 | 5 satırlık reklam brief'i | METIN | Seslendirme bekleniyor |
+| S3 | 20 Ara | Paz | 20:50 | GA4 raporunu 3 karara indir | RAPOR | Seslendirme bekleniyor |
+| S4 | 21 Ara | Pzt | 20:50 | AI asistanlar seni öneriyor mu? | GEO | Seslendirme bekleniyor |
+| S5 | 22 Ara | Sal | 20:50 | Terk edilen sepete izinle dön | TERK | Seslendirme bekleniyor |
+| S6 | 23 Ara | Çar | 20:50 | ChatGPT ürün öneriyor, satış sitende | VITRIN | Seslendirme bekleniyor |
+| S7 | 24 Ara | Per | 08:50 | Carousel geri döndü mü? | KAYDIR | Seslendirme bekleniyor |
+| S8 | 25 Ara | Cum | 21:20 | Google değişikliğini ne zaman görür? | INDEKS | Seslendirme bekleniyor |
+| S9 | 26 Ara | Cmt | 21:20 | Takipçini topluluğa çevir | TOPLULUK | Seslendirme bekleniyor |
+| S10 | 27 Ara | Paz | 20:50 | AI yanıtı yazsın, insan göndersin | DESTEK | Seslendirme bekleniyor |

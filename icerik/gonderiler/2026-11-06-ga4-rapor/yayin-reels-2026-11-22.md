@@ -25,3 +25,25 @@ Yorumlara RAPOR yaz, haftalık GA4 prompt'unu ve tablo şablonunu DM'den gönder
 
 #ga4 #yapayzeka #claude #dijitalpazarlama #analitik
 ```
+
+## Açıklama v2 (kendi sesli video için, 20 Aralık Pazar 20:50)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "karşılaştırp" (doğrusu: karşılaştırıp). v1 yukarıda duruyor.
+
+```
+GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.
+
+Videoda üç adımda gösteriyorum:
+
+1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.
+2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.
+3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.
+
+Sonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.
+
+Yorumlara RAPOR yaz, haftalık GA4 rapor prompt'unu ve tablo şablonunu DM'den göndereyim.
+
+Kendi hesabın için birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#ga4 #analitik #yapayzeka #dijitalpazarlama
+```
