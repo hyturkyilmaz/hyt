@@ -26,3 +26,12 @@ Engel: HubSpot sosyal izni (social.read ve yayın) yok; izin verilip 5 kanal Hub
 | 18 | INDEKS | Kayıt bekleniyor | `2026-10-17-google-indeks` |
 | 19 | TOPLULUK | Kayıt bekleniyor | `2026-11-08-whatsapp-topluluk` |
 | 20 | DESTEK | Kayıt bekleniyor | `2026-11-25-ai-destek` |
+
+## Drive paketi (19 Aralık, 17:00 TRT)
+
+- Klasör: `Calismalar/Videolar/reels-sesli-2026-12/` (https://drive.google.com/drive/folders/1h4xTq0QJaZn8unKNpjxXtxFM8YTMP9mA). Trend video kuyruğundan ayrı; `Videolar/yayin_kuyrugu.json`'a dokunulmadı.
+- İçerik: `yayin_kuyrugu.json` (20 video, 5 platform), `COWORK_TALIMATI.md`, her video için alt klasör + `yayin_paketi.md`. Video yüklü: ÖLÇÜM, HEDEF, DERS (`reels-kendi-sesi.mp4`).
+- Önerilen takvim: 21 Aralık 09:00'dan başlar, günde 5 slot, 24 Aralık 21:00'de biter. Kayıt gecikirse sıra korunur, kalanlar birer slot kayar.
+- Repo kopyası: `icerik/yayin/drive-paketi-2026-12-19/` (üretici: `icerik/araclar/drive-paketi-uret.py`, klasör kimlikleri `drive-klasorleri.json`).
+- HEDEF ve DERS için "Açıklama v2" yazıldı (19 Aralık).
+- HubSpot: 19 Aralık 17:00 denemesinde hâlâ `social.read` izni yok.

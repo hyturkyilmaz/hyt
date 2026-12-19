@@ -25,3 +25,25 @@ Yorumlara HEDEF yaz, 2027 bütçe tablosunu DM'den göndereyim.
 
 #dijitalpazarlama #performanspazarlama #butceplanlama #eticaret
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık)
+
+Seslendirme kaydıyla (Kayıt_19) aynı sıra: hedeften geriye, 3 adım, sonuç, tablo, görüşme daveti. Tek yazım hatası: "hesaplmak" (doğrusu: hesaplamak). v1 yukarıda duruyor.
+
+```
+2027 bütçeni "geçen yıl artı yüzde 20" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.
+
+Videoda üç adımda gösteriyorum:
+
+1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.
+2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.
+3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.
+
+Sonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.
+
+Yorumlara HEDEF yaz, 2027 bütçe tablosunu DM'den göndereyim.
+
+Kendi bütçeni birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret
+```
