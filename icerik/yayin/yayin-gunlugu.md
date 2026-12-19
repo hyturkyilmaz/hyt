@@ -83,3 +83,14 @@ Plan: `icerik/plan/sesli-eski-videolar-2026-12-18.md` (kullanıcı onayı 17 Ara
 | S8 | 25 Ara | Cum | 21:20 | Google değişikliğini ne zaman görür? | INDEKS | Seslendirme bekleniyor |
 | S9 | 26 Ara | Cmt | 21:20 | Takipçini topluluğa çevir | TOPLULUK | Seslendirme bekleniyor |
 | S10 | 27 Ara | Paz | 20:50 | AI yanıtı yazsın, insan göndersin | DESTEK | Seslendirme bekleniyor |
+
+## Kendi sesli kuyruk v2 · 19 Aralık 2026'dan (5 platform: FB, IG, YouTube, LinkedIn, X)
+
+Önceki "Sesli eski videolar 18-27 Aralık" tablosu bu kuyrukla değişti (silinmedi). Sıra ve saat: Drive `reels-sesli-2026-12/yayin_kuyrugu.json`.
+
+| Sıra | Tarih | Saat | Anahtar | Durum |
+|---|---|---|---|---|
+| 1 | 19 Ara Cmt | 21:00 | ÖLÇÜM | Masaüstünden zamanlanacak (kullanıcı kararı 19 Ara 19:45) |
+| 2 | 20 Ara Paz | 09:00 | HEDEF | Masaüstünden zamanlanacak |
+| 3 | 20 Ara Paz | 12:00 | DERS | Masaüstünden zamanlanacak |
+| 4-20 | 21-24 Ara | 09-12-15-18-21 | HEDİYE ... DESTEK | Seslendirme bekleniyor |
