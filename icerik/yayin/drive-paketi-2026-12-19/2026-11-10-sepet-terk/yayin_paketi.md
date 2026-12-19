@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 23 Aralık Çarşamba 21:00 TRT, beş platformda aynı saat |
+| Yayın | 23 Aralık Çarşamba 12:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | TERK (yalnız Instagram DM otomasyonu) |
 | Lead | Izinli sepet terk akışını ve 3 e-posta şablonunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "Hatırlatmlar" (doğrusu: Hatırlatmalar). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

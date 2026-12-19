@@ -35,3 +35,9 @@ Engel: HubSpot sosyal izni (social.read ve yayın) yok; izin verilip 5 kanal Hub
 - Repo kopyası: `icerik/yayin/drive-paketi-2026-12-19/` (üretici: `icerik/araclar/drive-paketi-uret.py`, klasör kimlikleri `drive-klasorleri.json`).
 - HEDEF ve DERS için "Açıklama v2" yazıldı (19 Aralık).
 - HubSpot: 19 Aralık 17:00 denemesinde hâlâ `social.read` izni yok.
+
+## v2 · hazır 3 video öne alındı (19 Aralık 19:00, kullanıcı onayı)
+
+- ÖLÇÜM 19 Aralık 21:00, HEDEF 20 Aralık 09:00, DERS 20 Aralık 12:00 (TRT, 5 platform). Kalan 17 video 21 Aralık 09:00 itibarıyla, sıra korunarak.
+- Drive: yeni `yayin_kuyrugu.json` yüklendi; eski dosya `yayin_kuyrugu-v1.json` adıyla duruyor. 3 videonun paketi de aynı şekilde (`yayin_paketi-v1.md` eski). Saat için JSON esas; kayıt bekleyen 17 paketin içindeki saat satırı kayıt geldikçe yenilenecek.
+- Tarayıcı denemesi: bu bulut oturumundaki tarayıcı kullanıcının hesaplarına girişli değil (geçici profil), şifre yazılmaz. Bilgisayar bağlantısı bekleyen iki duraklatılmış zamanlanmış görev yüzünden açılmadı. Yayın Claude masaüstü uygulaması + Claude in Chrome ile ya da elle.

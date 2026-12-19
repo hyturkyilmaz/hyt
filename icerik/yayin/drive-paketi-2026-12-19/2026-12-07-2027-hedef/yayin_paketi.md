@@ -1,10 +1,10 @@
-# Yayın paketi · 4. sıra · HEDEF · 2026-12-07-2027-hedef
+# Yayın paketi · 2. sıra · HEDEF · 2026-12-07-2027-hedef
 
 | Alan | Değer |
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Hazır (kendi sesi) |
-| Yayın | 21 Aralık Pazartesi 18:00 TRT, beş platformda aynı saat |
+| Yayın | 20 Aralık Pazar 09:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | HEDEF (yalnız Instagram DM otomasyonu) |
 | Lead | 2027 bütçe tablosunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "hesaplmak" (doğrusu: hesaplamak). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

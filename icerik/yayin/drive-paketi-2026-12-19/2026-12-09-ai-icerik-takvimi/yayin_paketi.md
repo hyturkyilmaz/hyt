@@ -1,10 +1,10 @@
-# Yayın paketi · 5. sıra · TAKVİM · 2026-12-09-ai-icerik-takvimi
+# Yayın paketi · 6. sıra · TAKVİM · 2026-12-09-ai-icerik-takvimi
 
 | Alan | Değer |
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 21 Aralık Pazartesi 21:00 TRT, beş platformda aynı saat |
+| Yayın | 21 Aralık Pazartesi 15:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | TAKVİM (yalnız Instagram DM otomasyonu) |
 | Lead | 90 günlük içerik takvimi prompt'unu ve tablo şablonunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "takvimni" (doğrusu: takvimini). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

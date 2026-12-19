@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 24 Aralık Perşembe 12:00 TRT, beş platformda aynı saat |
+| Yayın | 23 Aralık Çarşamba 18:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | KAYDIR (yalnız Instagram DM otomasyonu) |
 | Lead | Carousel kontrol listesini ve kapak şablonunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "etkileşmi" (doğrusu: etkileşimi). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 24 Aralık Perşembe 21:00 TRT, beş platformda aynı saat |
+| Yayın | 24 Aralık Perşembe 12:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | DESTEK (yalnız Instagram DM otomasyonu) |
 | Lead | AI destekli müşteri hizmetleri kural setini (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "müşterilrin" (doğrusu: müşterilerin). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 23 Aralık Çarşamba 09:00 TRT, beş platformda aynı saat |
+| Yayın | 22 Aralık Salı 15:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | PROMPT (yalnız Instagram DM otomasyonu) |
 | Lead | Ürün açıklaması prompt setini (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "açıklamlarını" (doğrusu: açıklamalarını). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X'te de aynı hata var. YouTube başlığı ve ilk yorumlar hatasız. |

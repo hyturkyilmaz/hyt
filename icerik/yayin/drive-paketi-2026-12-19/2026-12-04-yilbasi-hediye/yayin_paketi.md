@@ -1,4 +1,4 @@
-# Yayın paketi · 1. sıra · HEDİYE · 2026-12-04-yilbasi-hediye
+# Yayın paketi · 4. sıra · HEDİYE · 2026-12-04-yilbasi-hediye
 
 | Alan | Değer |
 |---|---|

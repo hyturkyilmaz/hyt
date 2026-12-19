@@ -1,10 +1,10 @@
-# Yayın paketi · 3. sıra · ÖLÇÜM · 2026-12-08-ga4-bakim
+# Yayın paketi · 1. sıra · ÖLÇÜM · 2026-12-08-ga4-bakim
 
 | Alan | Değer |
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Hazır (kendi sesi) |
-| Yayın | 21 Aralık Pazartesi 15:00 TRT, beş platformda aynı saat |
+| Yayın | 19 Aralık Cumartesi 21:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | ÖLÇÜM (yalnız Instagram DM otomasyonu) |
 | Lead | GA4 yıl sonu bakım listesini (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "saklma" (doğrusu: saklama). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

@@ -1,10 +1,10 @@
-# Yayın paketi · 7. sıra · DERS · 2026-12-06-kasim-dersleri
+# Yayın paketi · 3. sıra · DERS · 2026-12-06-kasim-dersleri
 
 | Alan | Değer |
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Hazır (kendi sesi) |
-| Yayın | 22 Aralık Salı 12:00 TRT, beş platformda aynı saat |
+| Yayın | 20 Aralık Pazar 12:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | DERS (yalnız Instagram DM otomasyonu) |
 | Lead | Kampanya el kitabı şablonunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "notlarnı" (doğrusu: notlarını). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

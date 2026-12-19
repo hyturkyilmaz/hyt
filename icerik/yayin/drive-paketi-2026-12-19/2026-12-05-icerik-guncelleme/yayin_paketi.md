@@ -1,4 +1,4 @@
-# Yayın paketi · 2. sıra · GÜNCEL · 2026-12-05-icerik-guncelleme
+# Yayın paketi · 5. sıra · GÜNCEL · 2026-12-05-icerik-guncelleme
 
 | Alan | Değer |
 |---|---|

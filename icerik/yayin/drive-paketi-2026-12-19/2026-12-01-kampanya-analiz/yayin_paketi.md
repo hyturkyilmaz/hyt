@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 22 Aralık Salı 15:00 TRT, beş platformda aynı saat |
+| Yayın | 21 Aralık Pazartesi 21:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | ANALİZ (yalnız Instagram DM otomasyonu) |
 | Lead | Kampanya kâr analizi tablosunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "analz" (doğrusu: analiz). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |

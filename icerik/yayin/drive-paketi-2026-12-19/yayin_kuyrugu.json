@@ -1,7 +1,9 @@
 {
  "aciklama": "Kendi sesli Reels kuyruğu (19 Aralık 2026 kullanıcı isteği). 20 video, 3 saat arayla 09:00, 12:00, 15:00, 18:00, 21:00 TRT, beş platformda aynı saat. Yalnız durum=hazir olan video zamanlanır. Kayıt bekleyen video slotuna yetişmezse sıra korunur: o video ve sonrakiler birer slot kayar, saatler yeniden hesaplanır. Durumlar: kayit_bekleniyor -> hazir -> planlandi -> yayinlandi | hata.",
  "olusturma": "2026-12-19",
- "baslangic": "2026-12-21T09:00:00+03:00",
+ "surum": 2,
+ "degisiklik": "v2 (19 Aralık 19:00): hazır 3 video öne alındı. ÖLÇÜM 19 Aralık 21:00, HEDEF 20 Aralık 09:00, DERS 20 Aralık 12:00. Kalan 17 video 21 Aralık 09:00 itibarıyla. v1 kopyası yayin_kuyrugu-v1.json.",
+ "baslangic": "2026-12-19T21:00:00+03:00",
  "slotlar": [
   "09:00",
   "12:00",
@@ -19,6 +21,150 @@
  "videolar": [
   {
    "sira": 1,
+   "pid": "2026-12-08-ga4-bakim",
+   "anahtar": "ÖLÇÜM",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-08-ga4-bakim",
+   "video_tam": "reels-kendi-sesi.mp4",
+   "video_platform": "reels-kendi-sesi.mp4",
+   "paket": "yayin_paketi.md",
+   "yayin_zamani": "2026-12-19T21:00:00+03:00",
+   "durum": "hazir",
+   "platformlar": {
+    "facebook": {
+     "durum": "hazir",
+     "zaman": "2026-12-19T21:00:00+03:00"
+    },
+    "instagram": {
+     "durum": "hazir",
+     "zaman": "2026-12-19T21:00:00+03:00"
+    },
+    "youtube": {
+     "durum": "hazir",
+     "zaman": "2026-12-19T21:00:00+03:00"
+    },
+    "linkedin": {
+     "durum": "hazir",
+     "zaman": "2026-12-19T21:00:00+03:00"
+    },
+    "x": {
+     "durum": "hazir",
+     "zaman": "2026-12-19T21:00:00+03:00"
+    }
+   },
+   "metinler": {
+    "instagram": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nYorumlara ÖLÇÜM yaz, GA4 yıl sonu bakım listesini DM'den göndereyim.\n\nKendi hesabına birlikte bakmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama",
+    "facebook": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabına birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama",
+    "youtube_baslik": "Yeni yıla temiz verilerle gir. GA4'te 30 dakikalık bakım.",
+    "youtube": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabına birlikte bakmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi hesabına birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret",
+    "linkedin_ilk_yorum": "GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda 3 adımda. GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#ga4 #analitik"
+   },
+   "yazim_hatasi": {
+    "hatali": "saklma",
+    "dogru": "saklama",
+    "x_te_var": false
+   }
+  },
+  {
+   "sira": 2,
+   "pid": "2026-12-07-2027-hedef",
+   "anahtar": "HEDEF",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-07-2027-hedef",
+   "video_tam": "reels-kendi-sesi.mp4",
+   "video_platform": "reels-kendi-sesi.mp4",
+   "paket": "yayin_paketi.md",
+   "yayin_zamani": "2026-12-20T09:00:00+03:00",
+   "durum": "hazir",
+   "platformlar": {
+    "facebook": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T09:00:00+03:00"
+    },
+    "instagram": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T09:00:00+03:00"
+    },
+    "youtube": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T09:00:00+03:00"
+    },
+    "linkedin": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T09:00:00+03:00"
+    },
+    "x": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T09:00:00+03:00"
+    }
+   },
+   "metinler": {
+    "instagram": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\nYorumlara HEDEF yaz, 2027 bütçe tablosunu DM'den göndereyim.\n\nKendi bütçeni birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret",
+    "facebook": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi bütçeni birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret",
+    "youtube_baslik": "2027 bütçesini \"geçen yıl + %20\" diye kurma. Hedeften geriye git.",
+    "youtube": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi bütçeni birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret #shorts",
+    "youtube_sabit_yorum": "2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi bütçeni birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama",
+    "linkedin_ilk_yorum": "2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın.\n\nVideoda 3 adımda. 2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#dijitalpazarlama #performanspazarlama"
+   },
+   "yazim_hatasi": {
+    "hatali": "hesaplmak",
+    "dogru": "hesaplamak",
+    "x_te_var": false
+   }
+  },
+  {
+   "sira": 3,
+   "pid": "2026-12-06-kasim-dersleri",
+   "anahtar": "DERS",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-06-kasim-dersleri",
+   "video_tam": "reels-kendi-sesi.mp4",
+   "video_platform": "reels-kendi-sesi.mp4",
+   "paket": "yayin_paketi.md",
+   "yayin_zamani": "2026-12-20T12:00:00+03:00",
+   "durum": "hazir",
+   "platformlar": {
+    "facebook": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T12:00:00+03:00"
+    },
+    "instagram": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T12:00:00+03:00"
+    },
+    "youtube": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T12:00:00+03:00"
+    },
+    "linkedin": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T12:00:00+03:00"
+    },
+    "x": {
+     "durum": "hazir",
+     "zaman": "2026-12-20T12:00:00+03:00"
+    }
+   },
+   "metinler": {
+    "instagram": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nYorumlara DERS yaz, kampanya el kitabı şablonunu DM'den göndereyim.\n\nEkibinle birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim",
+    "facebook": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nEkibinle birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim",
+    "youtube_baslik": "Kasım bitti. Notları şimdi yazmazsan gelecek Kasım aynı hataları yaşarsın.",
+    "youtube": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nEkibinle birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim #shorts",
+    "youtube_sabit_yorum": "Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nEkibinle birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama",
+    "linkedin_ilk_yorum": "Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın.\n\nVideoda 3 adımda. Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#dijitalpazarlama #eticaret"
+   },
+   "yazim_hatasi": {
+    "hatali": "notlarnı",
+    "dogru": "notlarını",
+    "x_te_var": false
+   }
+  },
+  {
+   "sira": 4,
    "pid": "2026-12-04-yilbasi-hediye",
    "anahtar": "HEDİYE",
    "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-04-yilbasi-hediye",
@@ -66,7 +212,7 @@
    }
   },
   {
-   "sira": 2,
+   "sira": 5,
    "pid": "2026-12-05-icerik-guncelleme",
    "anahtar": "GÜNCEL",
    "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-05-icerik-guncelleme",
@@ -114,106 +260,106 @@
    }
   },
   {
-   "sira": 3,
-   "pid": "2026-12-08-ga4-bakim",
-   "anahtar": "ÖLÇÜM",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-08-ga4-bakim",
+   "sira": 6,
+   "pid": "2026-12-09-ai-icerik-takvimi",
+   "anahtar": "TAKVİM",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-09-ai-icerik-takvimi",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
    "yayin_zamani": "2026-12-21T15:00:00+03:00",
-   "durum": "hazir",
+   "durum": "kayit_bekleniyor",
    "platformlar": {
     "facebook": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T15:00:00+03:00"
     },
     "instagram": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T15:00:00+03:00"
     },
     "youtube": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T15:00:00+03:00"
     },
     "linkedin": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T15:00:00+03:00"
     },
     "x": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T15:00:00+03:00"
     }
    },
    "metinler": {
-    "instagram": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nYorumlara ÖLÇÜM yaz, GA4 yıl sonu bakım listesini DM'den göndereyim.\n\nKendi hesabına birlikte bakmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama",
-    "facebook": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabına birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama",
-    "youtube_baslik": "Yeni yıla temiz verilerle gir. GA4'te 30 dakikalık bakım.",
-    "youtube": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabına birlikte bakmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda üç adımda gösteriyorum:\n\n1. Ayarları tek tek kontrol et: veri saklama, anahtar olaylar, kanal grubu, iç trafik ve referans hariç tutma.\n2. Veri saklma süresini 14 aya çıkar. Varsayılan 2 ay olabilir ve değişiklik geçmişe dönük çalışmaz; bugün yapmazsan Ocak'ta geçen yılla kıyas yapamazsın.\n3. Anahtar olayları sadeleştir. Satın alma, form ve WhatsApp tıklaması kalsın, gerisi gürültü.\n\nSonuç: Ocak'ta önünde gerçek siparişi, gerçek talebi ve hangi kanalın işe yaradığını gösteren temiz bir rapor olur. Her değişikliği tarihiyle not al; altı ay sonra \"bu rakam neden değişti?\" sorusunun cevabı orada.\n\nGA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi hesabına birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #eticaret",
-    "linkedin_ilk_yorum": "GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "E-ticaret sitende Ocak'ta \"geçen yıldan iyi miyiz?\" diye bakacaksan, cevabı bugün GA4'te yapacağın 30 dakikalık bakım belirliyor.\n\nVideoda 3 adımda. GA4 yıl sonu bakım listesini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#ga4 #analitik"
+    "instagram": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\nYorumlara TAKVİM yaz, 90 günlük içerik takvimi prompt'unu ve tablo şablonunu DM'den göndereyim.\n\nKendi markan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama",
+    "facebook": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi markan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama",
+    "youtube_baslik": "2027'nin ilk 90 gününü bir saatte planla.",
+    "youtube": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi markan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi markan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude",
+    "linkedin_ilk_yorum": "90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte p\n\nVideoda 3 adımda. 90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#icerikpazarlamasi #yapayzeka"
    },
    "yazim_hatasi": {
-    "hatali": "saklma",
-    "dogru": "saklama",
+    "hatali": "takvimni",
+    "dogru": "takvimini",
     "x_te_var": false
    }
   },
   {
-   "sira": 4,
-   "pid": "2026-12-07-2027-hedef",
-   "anahtar": "HEDEF",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-07-2027-hedef",
+   "sira": 7,
+   "pid": "2026-12-10-ajan-rutin",
+   "anahtar": "RUTİN",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-10-ajan-rutin",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
    "yayin_zamani": "2026-12-21T18:00:00+03:00",
-   "durum": "hazir",
+   "durum": "kayit_bekleniyor",
    "platformlar": {
     "facebook": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T18:00:00+03:00"
     },
     "instagram": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T18:00:00+03:00"
     },
     "youtube": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T18:00:00+03:00"
     },
     "linkedin": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T18:00:00+03:00"
     },
     "x": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-21T18:00:00+03:00"
     }
    },
    "metinler": {
-    "instagram": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\nYorumlara HEDEF yaz, 2027 bütçe tablosunu DM'den göndereyim.\n\nKendi bütçeni birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret",
-    "facebook": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi bütçeni birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret",
-    "youtube_baslik": "2027 bütçesini \"geçen yıl + %20\" diye kurma. Hedeften geriye git.",
-    "youtube": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi bütçeni birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama #eticaret #shorts",
-    "youtube_sabit_yorum": "2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın. Hedeften geriye giden hesap bir öğleden sonranı alır, bütün yılı rahatlatır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Dört satırlık hesabı yap: gelir hedefini ortalama sepete böl, siparişi bul; siparişi dönüşüm oranına böl, ziyareti bul; reklamdan gelmesi gereken payı belirle; tıklama maliyetiyle çarp, bütçeyi bul. Her rakam 2026 verinden gelsin, sonunda katkı payıyla kontrol et.\n2. Bütçeyi 70/20/10 gibi bir oranla dağıt: kanıtlanmış kanallar, büyüyen kanallar ve test.\n3. Yıla eşit yayma. Ocak sakin, Kasım yoğun; ayları geçen yılın talebine göre ağırlıklandır.\n\nSonuç: elinde hedefle bağlantılı, savunabileceğin bir bütçe olur. Her çeyrek başında gerçek rakamlarla yeniden hesaplmak da on beş dakika sürer.\n\n2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi bütçeni birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #performanspazarlama #butceplanlama",
-    "linkedin_ilk_yorum": "2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "2027 bütçeni \"geçen yıl artı yüzde 20\" diye kuruyorsan, yıl ortasında neden tutmadığını konuşacaksın.\n\nVideoda 3 adımda. 2027 bütçe tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#dijitalpazarlama #performanspazarlama"
+    "instagram": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nYorumlara RUTİN yaz, üç haftalık rutin için prompt setini DM'den göndereyim.\n\nKendi işine birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama",
+    "facebook": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi işine birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama",
+    "youtube_baslik": "Her hafta yaptığın 3 işi AI'a devret, pazartesi sabahını geri al.",
+    "youtube": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi işine birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi işine birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik",
+    "linkedin_ilk_yorum": "Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda 3 adımda. Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#yapayzeka #claude"
    },
    "yazim_hatasi": {
-    "hatali": "hesaplmak",
-    "dogru": "hesaplamak",
+    "hatali": "rutinlri",
+    "dogru": "rutinleri",
     "x_te_var": false
    }
   },
   {
-   "sira": 5,
-   "pid": "2026-12-09-ai-icerik-takvimi",
-   "anahtar": "TAKVİM",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-09-ai-icerik-takvimi",
+   "sira": 8,
+   "pid": "2026-12-01-kampanya-analiz",
+   "anahtar": "ANALİZ",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-01-kampanya-analiz",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -242,26 +388,26 @@
     }
    },
    "metinler": {
-    "instagram": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\nYorumlara TAKVİM yaz, 90 günlük içerik takvimi prompt'unu ve tablo şablonunu DM'den göndereyim.\n\nKendi markan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama",
-    "facebook": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi markan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama",
-    "youtube_baslik": "2027'nin ilk 90 gününü bir saatte planla.",
-    "youtube": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi markan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte planlayabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Takvimi bağlamla iste. \"Bana içerik takvimi yap\" yerine ne sattığını, kime sattığını, kampanya tarihlerini ve formatları yaz; çıktıyı tablo olarak iste: tarih, sütun, konu, format ve tek cümlelik hedef.\n2. İçeriği dört sütuna böl: e-ticaret, reklam, yapay zekâ ve SEO. Her sütuna bir pay ver.\n3. Her özel gün satış günü değil. Ramazan'ın başında, bayramda ve 8 Mart'ta indirim kodu yerine kısa bir tebrik ya da anlamlı bir hikâye paylaş; bayramda kargo çalışma saatlerini duyur.\n\nSonuç: elinde ilk haftası hazır, 90 günlük bir takvim olur. Sonra takvimni bir kez de sen kontrol et; tarihler ve hassas günler insan gözünden geçmeli.\n\n90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi markan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#icerikpazarlamasi #yapayzeka #claude",
-    "linkedin_ilk_yorum": "90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Ocak'ta her sabah \"bugün ne paylaşsam?\" diye düşünmek istemiyorsan, 2027'nin ilk 90 gününü Claude ile bir saatte p\n\nVideoda 3 adımda. 90 günlük içerik takvimi prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#icerikpazarlamasi #yapayzeka"
+    "instagram": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nYorumlara ANALİZ yaz, kampanya kâr analizi tablosunu DM'den göndereyim.\n\nKendi kampanyanı birlikte çözümlemek istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama",
+    "facebook": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi kampanyanı birlikte çözümlemek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama",
+    "youtube_baslik": "Kampanya bitti, ciro rekor kırdı. Peki kâr ne durumda?",
+    "youtube": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi kampanyanı birlikte çözümlemek istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi kampanyanı birlikte çözümlemek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka",
+    "linkedin_ilk_yorum": "Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda 3 adımda. Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #analitik"
    },
    "yazim_hatasi": {
-    "hatali": "takvimni",
-    "dogru": "takvimini",
+    "hatali": "analz",
+    "dogru": "analiz",
     "x_te_var": false
    }
   },
   {
-   "sira": 6,
-   "pid": "2026-12-10-ajan-rutin",
-   "anahtar": "RUTİN",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-10-ajan-rutin",
+   "sira": 9,
+   "pid": "2026-12-03-ikinci-siparis",
+   "anahtar": "İKİNCİ",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-03-ikinci-siparis",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -290,74 +436,74 @@
     }
    },
    "metinler": {
-    "instagram": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nYorumlara RUTİN yaz, üç haftalık rutin için prompt setini DM'den göndereyim.\n\nKendi işine birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama",
-    "facebook": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi işine birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama",
-    "youtube_baslik": "Her hafta yaptığın 3 işi AI'a devret, pazartesi sabahını geri al.",
-    "youtube": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi işine birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Devredeceğin üç işi seç: haftalık rapor, yorum ve DM özeti, fiyat ve etiket kontrolü. Rapor için GA4'ten toplu tablo, özet için kişisel verisi ayıklanmış metinler, kontrol için ürün fiyat tablosu yeterli.\n2. Prompt'u bir kez yaz ve kaydet. Aynı iskelet her hafta karşılaştırılabilir çıktı verir. Modele kişisel veri gitmez, veride olmayan sayı istenmez.\n3. Süreyi ölç. Örnekte elle üç saat süren iş, devredilince 40 dakikalık okumaya iniyor.\n\nSonuç: pazartesi sabahı önünde üç rutinin tek sayfalık özeti olur. AI hazırlar, kararı sen verirsin. Hatalı bir çıktı görürsen prompt'u güncelle ve tarihiyle not al; rutinlri her ay biraz daha iyi hale getirmenin yolu bu.\n\nÜç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi işine birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#yapayzeka #claude #verimlilik",
-    "linkedin_ilk_yorum": "Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Pazartesi sabahın rapor, mesaj ve fiyat kontrolüyle geçiyorsa, bu üç işi AI'a devredip o sabahı geri alabilirsin.\n\nVideoda 3 adımda. Üç haftalık rutin için prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#yapayzeka #claude"
+    "instagram": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nYorumlara İKİNCİ yaz, ikinci sipariş akışı şablonunu DM'den göndereyim.\n\nMağazan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama",
+    "facebook": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama",
+    "youtube_baslik": "Kampanya yeni müşteri getirdi. Seni büyütecek olan ikinci sipariş.",
+    "youtube": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama",
+    "linkedin_ilk_yorum": "Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi.\n\nVideoda 3 adımda. Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #musteriyonetimi"
    },
    "yazim_hatasi": {
-    "hatali": "rutinlri",
-    "dogru": "rutinleri",
+    "hatali": "müşteryi",
+    "dogru": "müşteriyi",
     "x_te_var": false
    }
   },
   {
-   "sira": 7,
-   "pid": "2026-12-06-kasim-dersleri",
-   "anahtar": "DERS",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-06-kasim-dersleri",
+   "sira": 10,
+   "pid": "2026-12-02-iade-yonetimi",
+   "anahtar": "İADE",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-02-iade-yonetimi",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
    "yayin_zamani": "2026-12-22T12:00:00+03:00",
-   "durum": "hazir",
+   "durum": "kayit_bekleniyor",
    "platformlar": {
     "facebook": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-22T12:00:00+03:00"
     },
     "instagram": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-22T12:00:00+03:00"
     },
     "youtube": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-22T12:00:00+03:00"
     },
     "linkedin": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-22T12:00:00+03:00"
     },
     "x": {
-     "durum": "hazir",
+     "durum": "kayit_bekleniyor",
      "zaman": "2026-12-22T12:00:00+03:00"
     }
    },
    "metinler": {
-    "instagram": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nYorumlara DERS yaz, kampanya el kitabı şablonunu DM'den göndereyim.\n\nEkibinle birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim",
-    "facebook": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nEkibinle birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim",
-    "youtube_baslik": "Kasım bitti. Notları şimdi yazmazsan gelecek Kasım aynı hataları yaşarsın.",
-    "youtube": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nEkibinle birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama #yonetim #shorts",
-    "youtube_sabit_yorum": "Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın. Kasım kampanyalarının beş dersi: platform raporu kasa değil, operasyon önce gelir, kampanya metni denetlenir, AI taslak yazar ama kararı insan verir, ölçü ciro değil kâr.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her ders bir kararla bitsin. \"Kargo yoğundu\" not; \"yedek kargo firması 1 Kasım'da hazır\" karar.\n2. 45 dakikalık bir ders toplantısı yap. Günlük notları ve rakamları masaya koy, ekipten herkes bir ders getirsin.\n3. Kişiyi değil süreci konuş. Her boşluğa bir kural, her kurala bir sahip ve bir tarih.\n\nSonuç: elinde tek bir kampanya el kitabı olur. Gelecek Ekim'de ilk iş onu aç; notlarnı ilk okuyan yine sen olacaksın.\n\nKampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nEkibinle birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#dijitalpazarlama #eticaret #performanspazarlama",
-    "linkedin_ilk_yorum": "Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Kampanya döneminden gerçekten ders çıkarmak istiyorsan notları şimdi yaz; yazmazsan gelecek Kasım aynı hataları yeniden yaşarsın.\n\nVideoda 3 adımda. Kampanya el kitabı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#dijitalpazarlama #eticaret"
+    "instagram": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nYorumlara İADE yaz, iade nedeni analiz tablosunu DM'den göndereyim.\n\nİade sürecini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama",
+    "facebook": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nİade sürecini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama",
+    "youtube_baslik": "Kampanyanın ikinci dalgası şimdi geliyor: iadeler.",
+    "youtube": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nİade sürecini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nİade sürecini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade",
+    "linkedin_ilk_yorum": "Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nVideoda 3 adımda. Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #musterideneyimi"
    },
    "yazim_hatasi": {
-    "hatali": "notlarnı",
-    "dogru": "notlarını",
+    "hatali": "nedenlrini",
+    "dogru": "nedenlerini",
     "x_te_var": false
    }
   },
   {
-   "sira": 8,
-   "pid": "2026-12-01-kampanya-analiz",
-   "anahtar": "ANALİZ",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-01-kampanya-analiz",
+   "sira": 11,
+   "pid": "2026-10-20-urun-aciklama-prompt",
+   "anahtar": "PROMPT",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-10-20-urun-aciklama-prompt",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -386,26 +532,26 @@
     }
    },
    "metinler": {
-    "instagram": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nYorumlara ANALİZ yaz, kampanya kâr analizi tablosunu DM'den göndereyim.\n\nKendi kampanyanı birlikte çözümlemek istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama",
-    "facebook": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi kampanyanı birlikte çözümlemek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama",
-    "youtube_baslik": "Kampanya bitti, ciro rekor kırdı. Peki kâr ne durumda?",
-    "youtube": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi kampanyanı birlikte çözümlemek istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda üç adımda gösteriyorum:\n\n1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.\n2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?\n3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.\n\nToplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.\n\nKampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi kampanyanı birlikte çözümlemek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #analitik #yapayzeka",
-    "linkedin_ilk_yorum": "Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?\n\nVideoda 3 adımda. Kampanya kâr analizi tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #analitik"
+    "instagram": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nYorumlara PROMPT yaz, ürün açıklaması prompt setini DM'den göndereyim.\n\nMağazanın tüm ürünleri için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi",
+    "facebook": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazanın tüm ürünleri için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi",
+    "youtube_baslik": "Ürün açıklamasını 3 dakikada yazdıran prompt. Kopyala, kendi ürününle doldur.",
+    "youtube": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazanın tüm ürünleri için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi #shorts",
+    "youtube_sabit_yorum": "Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazanın tüm ürünleri için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude",
+    "linkedin_ilk_yorum": "Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor.\n\nVideoda 3 adımda. Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #yapayzeka"
    },
    "yazim_hatasi": {
-    "hatali": "analz",
-    "dogru": "analiz",
-    "x_te_var": false
+    "hatali": "açıklamlarını",
+    "dogru": "açıklamalarını",
+    "x_te_var": true
    }
   },
   {
-   "sira": 9,
-   "pid": "2026-12-03-ikinci-siparis",
-   "anahtar": "İKİNCİ",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-03-ikinci-siparis",
+   "sira": 12,
+   "pid": "2026-11-04-reklam-metni-prompt",
+   "anahtar": "METIN",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-04-reklam-metni-prompt",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -434,26 +580,26 @@
     }
    },
    "metinler": {
-    "instagram": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nYorumlara İKİNCİ yaz, ikinci sipariş akışı şablonunu DM'den göndereyim.\n\nMağazan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama",
-    "facebook": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama",
-    "youtube_baslik": "Kampanya yeni müşteri getirdi. Seni büyütecek olan ikinci sipariş.",
-    "youtube": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.\n\nVideoda üç adımda gösteriyorum:\n\n1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.\n2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.\n3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.\n\nMüşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.\n\nIkinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musteriyonetimi #emailpazarlama",
-    "linkedin_ilk_yorum": "Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi.\n\nVideoda 3 adımda. Ikinci sipariş akışı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #musteriyonetimi"
+    "instagram": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nYorumlara METIN yaz, beş satırlık brief şablonunu ve prompt'u DM'den göndereyim.\n\nReklam metinlerini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka",
+    "facebook": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nReklam metinlerini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka",
+    "youtube_baslik": "AI'dan aldığın reklam metni zayıfsa, sorun çoğu zaman brief'te.",
+    "youtube": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nReklam metinlerini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka #shorts",
+    "youtube_sabit_yorum": "Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nReklam metinlerini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads",
+    "linkedin_ilk_yorum": "Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te.\n\nVideoda 3 adımda. Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#reklam #metaads"
    },
    "yazim_hatasi": {
-    "hatali": "müşteryi",
-    "dogru": "müşteriyi",
+    "hatali": "varyasyonlrı",
+    "dogru": "varyasyonları",
     "x_te_var": false
    }
   },
   {
-   "sira": 10,
-   "pid": "2026-12-02-iade-yonetimi",
-   "anahtar": "İADE",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-12-02-iade-yonetimi",
+   "sira": 13,
+   "pid": "2026-11-06-ga4-rapor",
+   "anahtar": "RAPOR",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-06-ga4-rapor",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -482,26 +628,26 @@
     }
    },
    "metinler": {
-    "instagram": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nYorumlara İADE yaz, iade nedeni analiz tablosunu DM'den göndereyim.\n\nİade sürecini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama",
-    "facebook": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nİade sürecini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama",
-    "youtube_baslik": "Kampanyanın ikinci dalgası şimdi geliyor: iadeler.",
-    "youtube": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nİade sürecini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nMesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.\n\nVideoda iki adımda gösteriyorum:\n\n1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.\n2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.\n\nSonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.\n\nIade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nİade sürecini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #musterideneyimi #iade",
-    "linkedin_ilk_yorum": "Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.\n\nVideoda 3 adımda. Iade nedeni analiz tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #musterideneyimi"
+    "instagram": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nYorumlara RAPOR yaz, haftalık GA4 rapor prompt'unu ve tablo şablonunu DM'den göndereyim.\n\nKendi hesabın için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama",
+    "facebook": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabın için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama",
+    "youtube_baslik": "GA4 raporu 40 sayfa olunca kimse okumuyor. Haftalık 1 sayfa yeter.",
+    "youtube": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabın için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi hesabın için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka",
+    "linkedin_ilk_yorum": "Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda 3 adımda. Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#ga4 #analitik"
    },
    "yazim_hatasi": {
-    "hatali": "nedenlrini",
-    "dogru": "nedenlerini",
+    "hatali": "karşılaştırp",
+    "dogru": "karşılaştırıp",
     "x_te_var": false
    }
   },
   {
-   "sira": 11,
-   "pid": "2026-10-20-urun-aciklama-prompt",
-   "anahtar": "PROMPT",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-10-20-urun-aciklama-prompt",
+   "sira": 14,
+   "pid": "2026-11-07-geo-gorunurluk",
+   "anahtar": "GEO",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-07-geo-gorunurluk",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -530,26 +676,26 @@
     }
    },
    "metinler": {
-    "instagram": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nYorumlara PROMPT yaz, ürün açıklaması prompt setini DM'den göndereyim.\n\nMağazanın tüm ürünleri için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi",
-    "facebook": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazanın tüm ürünleri için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi",
-    "youtube_baslik": "Ürün açıklamasını 3 dakikada yazdıran prompt. Kopyala, kendi ürününle doldur.",
-    "youtube": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazanın tüm ürünleri için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude #urunaciklamasi #shorts",
-    "youtube_sabit_yorum": "Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor. Kendi açıklamanı Claude'a üç dakikada yazdırabilirsin.\n\nVideoda iki adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: rol, ürün, kitle, kural ve çıktı. Köşeli parantezleri kendi ürününle doldur. Model eksik bilgiyi uydurmaz, işaretler.\n2. Yayından önce dört şeye bak: uydurma bilgi, anahtar kelime, ölçü ve marka diline uygunluk.\n\nYüz ürünün varsa akış aynı: ürün tablosu, prompt, kontrol, yayın. Sonuç: \"kaliteli ve şık\" yerine kumaşı, ölçüyü ve bakımı anlatan, hem Google'ın hem müşterinin okuduğu metinler.\n\nÜrün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazanın tüm ürünleri için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #yapayzeka #claude",
-    "linkedin_ilk_yorum": "Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Ürün açıklamlarını tedarikçiden kopyalıyorsan, Google da müşteri de seni aynı metni kullanan yüzlerce siteden ayıramıyor.\n\nVideoda 3 adımda. Ürün açıklaması prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #yapayzeka"
+    "instagram": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\nYorumlara GEO yaz, 10 soru ve 4 asistanlık ölçüm tablosunu DM'den göndereyim.\n\nMarkan için birlikte ölçmek istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama",
+    "facebook": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMarkan için birlikte ölçmek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama",
+    "youtube_baslik": "AI asistanlar seni öneriyor mu? Ayda bir saatte ölçebilirsin.",
+    "youtube": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMarkan için birlikte ölçmek istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMarkan için birlikte ölçmek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka",
+    "linkedin_ilk_yorum": "10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda 3 adımda. 10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#geo #seo"
    },
    "yazim_hatasi": {
-    "hatali": "açıklamlarını",
-    "dogru": "açıklamalarını",
-    "x_te_var": true
+    "hatali": "asistanlrda",
+    "dogru": "asistanlarda",
+    "x_te_var": false
    }
   },
   {
-   "sira": 12,
-   "pid": "2026-11-04-reklam-metni-prompt",
-   "anahtar": "METIN",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-04-reklam-metni-prompt",
+   "sira": 15,
+   "pid": "2026-11-10-sepet-terk",
+   "anahtar": "TERK",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-10-sepet-terk",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -578,26 +724,26 @@
     }
    },
    "metinler": {
-    "instagram": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nYorumlara METIN yaz, beş satırlık brief şablonunu ve prompt'u DM'den göndereyim.\n\nReklam metinlerini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka",
-    "facebook": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nReklam metinlerini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka",
-    "youtube_baslik": "AI'dan aldığın reklam metni zayıfsa, sorun çoğu zaman brief'te.",
-    "youtube": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nReklam metinlerini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads #yapayzeka #shorts",
-    "youtube_sabit_yorum": "Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te. Model bilmediği yerde tahmin eder, tahmin ettiği yerde abartır: en ucuz, asla buruşmaz, son 2 saat.\n\nVideoda üç adımda gösteriyorum:\n\n1. Beş satırlık brief yaz: ürün, fayda, kanıt, yasak ifadeler ve format. Format satırına Meta'da görünen ilk 125 karakteri, Google'da 30 karakterlik başlığı ve 90 karakterlik açıklamayı ekle.\n2. Aynı ürünü beş açıdan yazdır: fayda, kanıt, sorun, kullanım ve karşılaştırma. Sonra varyasyonlrı yasak listesine göre tara.\n3. Riskli ifadeyi kanıtla değiştir: \"en ucuz\" yerine fiyatı, \"son 2 saat\" yerine gerçek bitiş saatini yaz.\n\nSonuç: Meta ve Google'da test edebileceğin, mevzuata takılmayan on metin. Kazananı veriye bakarak sen seçersin.\n\nBeş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nReklam metinlerini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#reklam #metaads #googleads",
-    "linkedin_ilk_yorum": "Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "AI'dan aldığın reklam metni zayıfsa sorun çoğu zaman modelde değil, brief'te.\n\nVideoda 3 adımda. Beş satırlık brief şablonunu ve prompt'u WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#reklam #metaads"
+    "instagram": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nYorumlara TERK yaz, izinli sepet terk akışını ve 3 e-posta şablonunu DM'den göndereyim.\n\nMağazan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama",
+    "facebook": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama",
+    "youtube_baslik": "Terk edilen sepete dönmek satış getirir. Onay almadan dönmek ise risk.",
+    "youtube": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk",
+    "linkedin_ilk_yorum": "Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda 3 adımda. Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #emailpazarlama"
    },
    "yazim_hatasi": {
-    "hatali": "varyasyonlrı",
-    "dogru": "varyasyonları",
+    "hatali": "Hatırlatmlar",
+    "dogru": "Hatırlatmalar",
     "x_te_var": false
    }
   },
   {
-   "sira": 13,
-   "pid": "2026-11-06-ga4-rapor",
-   "anahtar": "RAPOR",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-06-ga4-rapor",
+   "sira": 16,
+   "pid": "2026-11-03-chatgpt-vitrin",
+   "anahtar": "VITRIN",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-03-chatgpt-vitrin",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -626,26 +772,26 @@
     }
    },
    "metinler": {
-    "instagram": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nYorumlara RAPOR yaz, haftalık GA4 rapor prompt'unu ve tablo şablonunu DM'den göndereyim.\n\nKendi hesabın için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama",
-    "facebook": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabın için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama",
-    "youtube_baslik": "GA4 raporu 40 sayfa olunca kimse okumuyor. Haftalık 1 sayfa yeter.",
-    "youtube": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi hesabın için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda üç adımda gösteriyorum:\n\n1. Prompt'un iskeletini kur: veri, odak, neden, karar ve yasak. Modele ne bulacağını değil, neye bakacağını söyle.\n2. Veriyi güvenli hazırla. GA4'ten toplu tabloyu dışa aktar; e-posta, telefon ve kullanıcı kimliği asla modele gitmez.\n3. Rapor değil, karar iste. Claude bu haftayı geçen haftayla karşılaştırp %10'dan büyük değişimleri ve olası nedenlerini yazsın; sonunda en fazla üç karar, her birinin bir sahibi.\n\nSonuç: pazartesi toplantısına 40 sayfa değil, okunan bir sayfa ve üç karar götürürsün.\n\nHaftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi hesabın için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#ga4 #analitik #yapayzeka",
-    "linkedin_ilk_yorum": "Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "GA4 raporun 40 sayfa ve kimse okumuyorsa, haftada bir sayfalık bir özete geçmenin zamanı geldi.\n\nVideoda 3 adımda. Haftalık GA4 rapor prompt'unu ve tablo şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#ga4 #analitik"
+    "instagram": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nYorumlara VITRIN yaz, AI alışverişe hazır ürün kartı şablonunu DM'den göndereyim.\n\nKataloğunu birlikte hazırlamak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti",
+    "facebook": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKataloğunu birlikte hazırlamak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti",
+    "youtube_baslik": "ChatGPT ürün öneriyor, satış senin sitende bitiyor.",
+    "youtube": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKataloğunu birlikte hazırlamak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti #shorts",
+    "youtube_sabit_yorum": "AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKataloğunu birlikte hazırlamak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo",
+    "linkedin_ilk_yorum": "AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor.\n\nVideoda 3 adımda. AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #chatgpt"
    },
    "yazim_hatasi": {
-    "hatali": "karşılaştırp",
-    "dogru": "karşılaştırıp",
+    "hatali": "kıyaslanbilir",
+    "dogru": "kıyaslanabilir",
     "x_te_var": false
    }
   },
   {
-   "sira": 14,
-   "pid": "2026-11-07-geo-gorunurluk",
-   "anahtar": "GEO",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-07-geo-gorunurluk",
+   "sira": 17,
+   "pid": "2026-11-05-carousel-reels",
+   "anahtar": "KAYDIR",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-05-carousel-reels",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -674,26 +820,26 @@
     }
    },
    "metinler": {
-    "instagram": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\nYorumlara GEO yaz, 10 soru ve 4 asistanlık ölçüm tablosunu DM'den göndereyim.\n\nMarkan için birlikte ölçmek istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama",
-    "facebook": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMarkan için birlikte ölçmek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama",
-    "youtube_baslik": "AI asistanlar seni öneriyor mu? Ayda bir saatte ölçebilirsin.",
-    "youtube": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMarkan için birlikte ölçmek istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda üç adımda gösteriyorum:\n\n1. Müşterilerinin soracağı 10 soruyu ChatGPT, Gemini, Claude ve Perplexity'ye sor. Dört asistanlrda iki şeye bak: anıldın mı, kaynak oldun mu? Sonucu tabloya yaz.\n2. Sayfanı alıntılanacak gibi kur: net cevap ilk iki cümlede, kanıt rakamla, güncelleme tarihi görünür.\n3. Hizmet sayfanı cevaba çevir. \"Biz kimiz\" yerine kime, ne kadar sürede, ne çıktı verdiğini yaz.\n\nSonuç: her ay hangi soruda görünmediğini bilir, o soruya cevap veren sayfayı yazarsın. Garanti yok ama alıntılanma olasılığın artar.\n\n10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMarkan için birlikte ölçmek istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#geo #seo #yapayzeka",
-    "linkedin_ilk_yorum": "10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Müşterilerin artık Google'dan önce AI asistanlarına soruyor. Seni öneriyorlar mı, ayda bir saatte ölçebilirsin.\n\nVideoda 3 adımda. 10 soru ve 4 asistanlık ölçüm tablosunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#geo #seo"
+    "instagram": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nYorumlara KAYDIR yaz, carousel kontrol listesini ve kapak şablonunu DM'den göndereyim.\n\nHesabının içerik düzenini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama",
+    "facebook": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nHesabının içerik düzenini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama",
+    "youtube_baslik": "Carousel geri döndü mü? Takipçi etkileşimine bakınca cevap evet gibi.",
+    "youtube": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nHesabının içerik düzenini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nHesabının içerik düzenini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi",
+    "linkedin_ilk_yorum": "Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak.\n\nVideoda 3 adımda. Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#instagram #sosyalmedya"
    },
    "yazim_hatasi": {
-    "hatali": "asistanlrda",
-    "dogru": "asistanlarda",
+    "hatali": "etkileşmi",
+    "dogru": "etkileşimi",
     "x_te_var": false
    }
   },
   {
-   "sira": 15,
-   "pid": "2026-11-10-sepet-terk",
-   "anahtar": "TERK",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-10-sepet-terk",
+   "sira": 18,
+   "pid": "2026-10-17-google-indeks",
+   "anahtar": "INDEKS",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-10-17-google-indeks",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -722,26 +868,26 @@
     }
    },
    "metinler": {
-    "instagram": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nYorumlara TERK yaz, izinli sepet terk akışını ve 3 e-posta şablonunu DM'den göndereyim.\n\nMağazan için birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama",
-    "facebook": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama",
-    "youtube_baslik": "Terk edilen sepete dönmek satış getirir. Onay almadan dönmek ise risk.",
-    "youtube": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nMağazan için birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kanalı doğru seç. E-posta ve SMS ile hatırlatma için ticari ileti onayı ve İYS kaydı gerekir; her mesajda ret bağlantısı olur.\n2. Üç mesaj yeter: 1 saat sonra nazik hatırlatma, 24 saat sonra soru ve yardım teklifi, 72 saat sonra son mesaj. Sonra dur.\n3. Büyük liste değil, onaylı liste. Onay tarihini sakla; onayı olmayana mesaj gitmez.\n\nGöndermeden önce kontrol et: sahte aciliyet ya da olmayan indirim varsa düzelt. Hatırlatmlar ısrara dönünce müşteri ret bağlantısına basar.\n\nSonuç: izinli, ölçülü ve satış getiren bir sepet akışı. Bu not hukuki görüş değildir.\n\nIzinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nMağazan için birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #emailpazarlama #kvkk",
-    "linkedin_ilk_yorum": "Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Sepetini bırakan müşteriye dönmek satış getirir. Onay almadan dönmek ise hem müşteriyi yorar hem yasal risk taşır.\n\nVideoda 3 adımda. Izinli sepet terk akışını ve 3 e-posta şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #emailpazarlama"
+    "instagram": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nYorumlara INDEKS yaz, haftalık dizin kontrolü prompt setini DM'den göndereyim.\n\nSiten için birlikte bakmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama",
+    "facebook": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nSiten için birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama",
+    "youtube_baslik": "Google bir değişikliği ne zaman görür? Bu sefer cevabı Google'ın kendisi verdi.",
+    "youtube": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nSiten için birlikte bakmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nSiten için birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka",
+    "linkedin_ilk_yorum": "Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\nVideoda 3 adımda. Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#seo #googlesearchconsole"
    },
    "yazim_hatasi": {
-    "hatali": "Hatırlatmlar",
-    "dogru": "Hatırlatmalar",
+    "hatali": "sayfalrın",
+    "dogru": "sayfaların",
     "x_te_var": false
    }
   },
   {
-   "sira": 16,
-   "pid": "2026-11-03-chatgpt-vitrin",
-   "anahtar": "VITRIN",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-03-chatgpt-vitrin",
+   "sira": 19,
+   "pid": "2026-11-08-whatsapp-topluluk",
+   "anahtar": "TOPLULUK",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-08-whatsapp-topluluk",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -770,26 +916,26 @@
     }
    },
    "metinler": {
-    "instagram": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nYorumlara VITRIN yaz, AI alışverişe hazır ürün kartı şablonunu DM'den göndereyim.\n\nKataloğunu birlikte hazırlamak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti",
-    "facebook": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKataloğunu birlikte hazırlamak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti",
-    "youtube_baslik": "ChatGPT ürün öneriyor, satış senin sitende bitiyor.",
-    "youtube": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKataloğunu birlikte hazırlamak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo #urunkarti #shorts",
-    "youtube_sabit_yorum": "AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor. Ürünün o kıyas listesine giriyor mu?\n\nVideoda üç adımda gösteriyorum:\n\n1. Asistanın neyi okuduğunu bil: başlık, fiyat, özellikler ve yorumlar. Belirsiz bilgi kıyas tablosunda elenir.\n2. Ürün kartını kıyaslanbilir yaz. \"Doğal kumaş\" değil \"%100 keten\", \"standart beden\" değil beden tablosu.\n3. AI trafiğini GA4'te ayrı bir kanal grubunda ölç ki organik içinde kaybolmasın.\n\nSonuç: asistanın okuyup kıyaslayabildiği ürün kartları ve bu kanaldan gelen satışı gösteren temiz bir rapor. Ayda bir kendi ürününü sor, sonucu kaydet.\n\nAI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKataloğunu birlikte hazırlamak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#eticaret #chatgpt #seo",
-    "linkedin_ilk_yorum": "AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Müşterin artık ürün ararken ChatGPT'ye soruyor. Asistan kıyaslıyor, karar verince müşteri senin sitene geliyor ve satış orada bitiyor.\n\nVideoda 3 adımda. AI alışverişe hazır ürün kartı şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#eticaret #chatgpt"
+    "instagram": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nYorumlara TOPLULUK yaz, topluluk kurulum ve haftalık ritim şablonunu DM'den göndereyim.\n\nKendi topluluğunu birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama",
+    "facebook": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi topluluğunu birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama",
+    "youtube_baslik": "Instagram'da görünürsün, WhatsApp Topluluğu'nda konuşursun.",
+    "youtube": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi topluluğunu birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama #shorts",
+    "youtube_sabit_yorum": "Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "linkedin": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi topluluğunu birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya",
+    "linkedin_ilk_yorum": "Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
+    "x": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur.\n\nVideoda 3 adımda. Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#whatsapp #topluluk"
    },
    "yazim_hatasi": {
-    "hatali": "kıyaslanbilir",
-    "dogru": "kıyaslanabilir",
-    "x_te_var": false
+    "hatali": "konuşmlar",
+    "dogru": "konuşmalar",
+    "x_te_var": true
    }
   },
   {
-   "sira": 17,
-   "pid": "2026-11-05-carousel-reels",
-   "anahtar": "KAYDIR",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-05-carousel-reels",
+   "sira": 20,
+   "pid": "2026-11-25-ai-destek",
+   "anahtar": "DESTEK",
+   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-25-ai-destek",
    "video_tam": "reels-kendi-sesi.mp4",
    "video_platform": "reels-kendi-sesi.mp4",
    "paket": "yayin_paketi.md",
@@ -815,150 +961,6 @@
     "x": {
      "durum": "kayit_bekleniyor",
      "zaman": "2026-12-24T12:00:00+03:00"
-    }
-   },
-   "metinler": {
-    "instagram": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nYorumlara KAYDIR yaz, carousel kontrol listesini ve kapak şablonunu DM'den göndereyim.\n\nHesabının içerik düzenini birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama",
-    "facebook": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nHesabının içerik düzenini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama",
-    "youtube_baslik": "Carousel geri döndü mü? Takipçi etkileşimine bakınca cevap evet gibi.",
-    "youtube": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nHesabının içerik düzenini birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak. Socialinsider'ın 2026 ikinci çeyrek verisinde takipçi başına etkileşim carousel'de %0,50, Reels'te %0,48, tek görselde %0,33.\n\nVideoda üç adımda gösteriyorum:\n\n1. Kapak tek iş yapar: durdurur. En fazla 8 kelime ve 1 rakam.\n2. Başkasının listesini değil, kendi örneğini ve ekran görüntünü kullan. Instagram özgün içeriği öne çıkardığını açıkladı.\n3. Paylaşmadan önce 5 kontrol: kapak, akış, okunurluk, müzik ve çağrı.\n\nSonuç: kaydedilen ve paylaşılan carousel'ler. Erişimde Reels hâlâ önde, ama etkileşmi belirleyen asıl şey format değil, kapak.\n\nCarousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nHesabının içerik düzenini birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#instagram #sosyalmedya #icerikpazarlamasi",
-    "linkedin_ilk_yorum": "Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Instagram'da hangi formata emek vereceğini düşünüyorsan carousel'e bir daha bak.\n\nVideoda 3 adımda. Carousel kontrol listesini ve kapak şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#instagram #sosyalmedya"
-   },
-   "yazim_hatasi": {
-    "hatali": "etkileşmi",
-    "dogru": "etkileşimi",
-    "x_te_var": false
-   }
-  },
-  {
-   "sira": 18,
-   "pid": "2026-10-17-google-indeks",
-   "anahtar": "INDEKS",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-10-17-google-indeks",
-   "video_tam": "reels-kendi-sesi.mp4",
-   "video_platform": "reels-kendi-sesi.mp4",
-   "paket": "yayin_paketi.md",
-   "yayin_zamani": "2026-12-24T15:00:00+03:00",
-   "durum": "kayit_bekleniyor",
-   "platformlar": {
-    "facebook": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T15:00:00+03:00"
-    },
-    "instagram": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T15:00:00+03:00"
-    },
-    "youtube": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T15:00:00+03:00"
-    },
-    "linkedin": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T15:00:00+03:00"
-    },
-    "x": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T15:00:00+03:00"
-    }
-   },
-   "metinler": {
-    "instagram": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nYorumlara INDEKS yaz, haftalık dizin kontrolü prompt setini DM'den göndereyim.\n\nSiten için birlikte bakmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama",
-    "facebook": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nSiten için birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama",
-    "youtube_baslik": "Google bir değişikliği ne zaman görür? Bu sefer cevabı Google'ın kendisi verdi.",
-    "youtube": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nSiten için birlikte bakmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\n2 Ekim'de Search Central Live'da Gary Illyes tipik süreleri paylaştı: yeni bir sayfa yaklaşık 20 saatte bulunuyor, bilinen bir sayfa ortalama 30 günde yeniden taranıyor, çekirdek güncelleme sonrası toparlanma 3 ile 6 ay sürüyor.\n\nVideoda iki adımda gösteriyorum:\n\n1. Haftalık kontrol prompt'unu kaydet: Search Console verisinden son 28 günde hiç gösterim almayan sayfalrın listesini çıkar, her biri için dizin durumu ve tek cümlelik öneri.\n2. Beklentini değişikliğin türüne göre ayarla. İki gün geçtiyse ve sayfa bulunmadıysa bak; iki saat geçtiyse bekle.\n\nSonuç: panik yerine ölçü. Gereksiz değişiklik, beklemekten daha pahalıya patlar.\n\nHaftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nSiten için birlikte bakmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#seo #googlesearchconsole #yapayzeka",
-    "linkedin_ilk_yorum": "Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Sayfanı yayınladın ve Google'da hâlâ çıkmıyor mu? Ne kadar beklemen gerektiğini bu sefer Google'ın kendisi söyledi.\n\nVideoda 3 adımda. Haftalık dizin kontrolü prompt setini WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#seo #googlesearchconsole"
-   },
-   "yazim_hatasi": {
-    "hatali": "sayfalrın",
-    "dogru": "sayfaların",
-    "x_te_var": false
-   }
-  },
-  {
-   "sira": 19,
-   "pid": "2026-11-08-whatsapp-topluluk",
-   "anahtar": "TOPLULUK",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-08-whatsapp-topluluk",
-   "video_tam": "reels-kendi-sesi.mp4",
-   "video_platform": "reels-kendi-sesi.mp4",
-   "paket": "yayin_paketi.md",
-   "yayin_zamani": "2026-12-24T18:00:00+03:00",
-   "durum": "kayit_bekleniyor",
-   "platformlar": {
-    "facebook": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T18:00:00+03:00"
-    },
-    "instagram": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T18:00:00+03:00"
-    },
-    "youtube": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T18:00:00+03:00"
-    },
-    "linkedin": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T18:00:00+03:00"
-    },
-    "x": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T18:00:00+03:00"
-    }
-   },
-   "metinler": {
-    "instagram": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nYorumlara TOPLULUK yaz, topluluk kurulum ve haftalık ritim şablonunu DM'den göndereyim.\n\nKendi topluluğunu birlikte kurmak istersen DM'de \"görüşme\" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama",
-    "facebook": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı burada:\nhttps://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi topluluğunu birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama",
-    "youtube_baslik": "Instagram'da görünürsün, WhatsApp Topluluğu'nda konuşursun.",
-    "youtube": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\nKendi topluluğunu birlikte kurmak istersen https://hyturkyilmaz.com üzerinden yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya #dijitalpazarlama #shorts",
-    "youtube_sabit_yorum": "Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "linkedin": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur. Takipçini WhatsApp Topluluğu'na taşımak, yorumdan sonra ilişkiyi sürdürmenin en sade yolu.\n\nVideoda üç adımda gösteriyorum:\n\n1. Gizlilik: numaranın kime görüneceğini davet mesajında açıkça yaz. Duyuru grubunda üye listesi gizli, yalnız yöneticiler görünür.\n2. Ritim: haftada 3 mesaj yeter. Pazartesi gelişme, çarşamba soru, cuma şablon.\n3. Duyuru: tek başlık, 3 madde, tek bağlantı. Uzun paragrafı kimse okumaz.\n\nSonuç: sessizce sönmeyen, gürültüyle de bunaltmayan bir topluluk. Haftanın sorularını kişi bilgilerini çıkararak özetle, cevabı cuma paylaş.\n\nTopluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum, bağlantı ilk yorumda.\n\nKendi topluluğunu birlikte kurmak istersen bana mesaj at; birebir danışmanlık ve eğitim seçeneklerini ileteyim.\n\n#whatsapp #topluluk #sosyalmedya",
-    "linkedin_ilk_yorum": "Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh",
-    "x": "Instagram'da görünürsün ama asıl konuşmlar bir toplulukta olur.\n\nVideoda 3 adımda. Topluluk kurulum ve haftalık ritim şablonunu WhatsApp Topluluğu'nda paylaşıyorum: https://chat.whatsapp.com/GKWDdd2jVy3GNCngWVHPhh\n\n#whatsapp #topluluk"
-   },
-   "yazim_hatasi": {
-    "hatali": "konuşmlar",
-    "dogru": "konuşmalar",
-    "x_te_var": true
-   }
-  },
-  {
-   "sira": 20,
-   "pid": "2026-11-25-ai-destek",
-   "anahtar": "DESTEK",
-   "klasor": "Calismalar/Videolar/reels-sesli-2026-12/2026-11-25-ai-destek",
-   "video_tam": "reels-kendi-sesi.mp4",
-   "video_platform": "reels-kendi-sesi.mp4",
-   "paket": "yayin_paketi.md",
-   "yayin_zamani": "2026-12-24T21:00:00+03:00",
-   "durum": "kayit_bekleniyor",
-   "platformlar": {
-    "facebook": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T21:00:00+03:00"
-    },
-    "instagram": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T21:00:00+03:00"
-    },
-    "youtube": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T21:00:00+03:00"
-    },
-    "linkedin": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T21:00:00+03:00"
-    },
-    "x": {
-     "durum": "kayit_bekleniyor",
-     "zaman": "2026-12-24T21:00:00+03:00"
     }
    },
    "metinler": {

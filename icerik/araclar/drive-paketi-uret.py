@@ -16,6 +16,10 @@ SIRA = ("2026-12-04-yilbasi-hediye 2026-12-05-icerik-guncelleme 2026-12-08-ga4-b
         "2026-11-05-carousel-reels 2026-10-17-google-indeks 2026-11-08-whatsapp-topluluk 2026-11-25-ai-destek").split()
 BASLANGIC = dt.datetime(2026, 12, 21)
 SAATLER = [9, 12, 15, 18, 21]
+# Kullanıcı onayı 19 Aralık 19:00: kaydı hazır 3 video sırayı beklemeden hemen başlar.
+ONCELIKLI = {'2026-12-08-ga4-bakim': dt.datetime(2026, 12, 19, 21), '2026-12-07-2027-hedef': dt.datetime(2026, 12, 20, 9),
+             '2026-12-06-kasim-dersleri': dt.datetime(2026, 12, 20, 12)}
+SIRA = [p for p in ONCELIKLI] + [p for p in SIRA if p not in ONCELIKLI]
 PLATFORMLAR = ['facebook', 'instagram', 'youtube', 'linkedin', 'x']
 
 def xlen(s):  # X: her bağlantı 23 karakter sayılır
@@ -73,8 +77,11 @@ def paket(pid, n):
         son = f'\n\n{lead_b} WhatsApp Topluluğu\'nda: {WA}'
         x = ilk_cumle(hook, 280 - xlen(son)) + son
     x_hata = hata in x
-    gun = n // 5
-    zaman = (BASLANGIC + dt.timedelta(days=gun)).replace(hour=SAATLER[n % 5])
+    if pid in ONCELIKLI:
+        zaman = ONCELIKLI[pid]
+    else:
+        k = n - len(ONCELIKLI)
+        zaman = (BASLANGIC + dt.timedelta(days=k // 5)).replace(hour=SAATLER[k % 5])
     zs = zaman.strftime('%Y-%m-%dT%H:%M:00+03:00')
     video_var = os.path.exists(os.path.join(G, pid, 'medya', 'reels-kendi-sesi.mp4'))
     return dict(pid=pid, sira=n + 1, anahtar=anahtar, lead=lead_b, hata=hata, dogru=dogru, zaman=zs, zaman_dt=zaman,
@@ -142,7 +149,7 @@ def main():
     os.makedirs(CIKTI, exist_ok=True)
     kuyruk = dict(
         aciklama="Kendi sesli Reels kuyruğu (19 Aralık 2026 kullanıcı isteği). 20 video, 3 saat arayla 09:00, 12:00, 15:00, 18:00, 21:00 TRT, beş platformda aynı saat. Yalnız durum=hazir olan video zamanlanır. Kayıt bekleyen video slotuna yetişmezse sıra korunur: o video ve sonrakiler birer slot kayar, saatler yeniden hesaplanır. Durumlar: kayit_bekleniyor -> hazir -> planlandi -> yayinlandi | hata.",
-        olusturma="2026-12-19", baslangic="2026-12-21T09:00:00+03:00", slotlar=["09:00", "12:00", "15:00", "18:00", "21:00"],
+        olusturma="2026-12-19", surum=2, degisiklik="v2 (19 Aralık 19:00): hazır 3 video öne alındı. ÖLÇÜM 19 Aralık 21:00, HEDEF 20 Aralık 09:00, DERS 20 Aralık 12:00. Kalan 17 video 21 Aralık 09:00 itibarıyla. v1 kopyası yayin_kuyrugu-v1.json.", baslangic="2026-12-19T21:00:00+03:00", slotlar=["09:00", "12:00", "15:00", "18:00", "21:00"],
         platformlar=PLATFORMLAR, videolar=[])
     for n, pid in enumerate(SIRA):
         p = paket(pid, n)

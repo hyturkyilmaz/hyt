@@ -4,7 +4,7 @@
 |---|---|
 | Video | `reels-kendi-sesi.mp4` (1080×1920, H.264, AAC, altyazısız, kendi sesi) |
 | Durum | Kayıt bekleniyor: video gelince bu klasöre eklenir |
-| Yayın | 24 Aralık Perşembe 09:00 TRT, beş platformda aynı saat |
+| Yayın | 23 Aralık Çarşamba 15:00 TRT, beş platformda aynı saat |
 | Anahtar kelime | VITRIN (yalnız Instagram DM otomasyonu) |
 | Lead | AI alışverişe hazır ürün kartı şablonunu (Drive PDF bağlantısı DM'de; diğer platformlarda WhatsApp Topluluğu) |
 | Yazım hatası | "kıyaslanbilir" (doğrusu: kıyaslanabilir). Instagram, Facebook, YouTube açıklaması ve LinkedIn'de var. X kısa metninde hata yok (hatalı kelime kısa metne girmiyor). YouTube başlığı ve ilk yorumlar hatasız. |
