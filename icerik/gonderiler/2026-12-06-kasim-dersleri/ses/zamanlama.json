@@ -1,0 +1,40 @@
+{
+ "bolumler": [
+  {
+   "id": "01",
+   "bas": 0.2,
+   "sure": 4.92
+  },
+  {
+   "id": "02",
+   "bas": 5.92,
+   "sure": 9.36
+  },
+  {
+   "id": "03",
+   "bas": 16.11,
+   "sure": 6.61
+  },
+  {
+   "id": "04",
+   "bas": 23.43,
+   "sure": 4.75
+  },
+  {
+   "id": "05",
+   "bas": 28.96,
+   "sure": 5.45
+  },
+  {
+   "id": "06",
+   "bas": 35.24,
+   "sure": 2.45
+  },
+  {
+   "id": "07",
+   "bas": 39.14,
+   "sure": 4.36
+  }
+ ],
+ "not": "Elle hizalandı: tek kelimelik 'Bir/İki/Üç' duraklamaları otomatik bölmeyi şaşırttı."
+}
