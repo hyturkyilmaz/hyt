@@ -25,3 +25,25 @@ Yorumlara GÜNCEL yaz, yıl sonu içerik bakım listesini DM'den göndereyim.
 
 #seo #icerikpazarlamasi #geo #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "güncellemyi" (doğrusu: güncellemeyi). v1 yukarıda duruyor.
+
+```
+Sitende hâlâ başlığında 2025 yazan bir sayfa var mı? Yeni içerik yazmadan önce eskisini güncellemek çoğu zaman daha hızlı sonuç veriyor.
+
+Videoda üç adımda gösteriyorum:
+
+1. Her sayfa için tek karar ver: bilgi eskidiyse güncelle, aynı konuda iki sayfa varsa zayıfı güçlüye 301 ile birleştir, hâlâ doğruysa dokunma, ürün yoksa en yakın kategoriye yönlendir. Hiçbir içeriği silme.
+2. Güncel hâli gerçekten güncel olsun: yeni yılın rakamı, yeni kaynak, yeni ekran görüntüsü.
+3. Yalnızca tarihi değiştirmek güncellemek değildir. Önce içeriği yenile, sonra güncellemyi tarihle göster.
+
+Sonuç: Search Console'da trafiği düşen sayfalar toparlanır; hem Google hem AI asistanlar güncel ve kaynaklı sayfayı tercih eder.
+
+Yorumlara GÜNCEL yaz, yıl sonu içerik bakım listesini DM'den göndereyim.
+
+Siten için birlikte bakmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#seo #icerikpazarlamasi #geo #dijitalpazarlama
+```

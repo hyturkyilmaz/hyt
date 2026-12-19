@@ -25,3 +25,26 @@ Yorumlara İADE yaz, iade nedeni analiz tablosunu DM'den göndereyim.
 
 #eticaret #musterideneyimi #iade #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "nedenlrini" (doğrusu: nedenlerini). v1 yukarıda duruyor.
+
+```
+Kampanya bitince ikinci dalga gelir: iadeler. İadeyi kayıp değil, müşterinin sana yazdığı en dürüst geri bildirim olarak kullanabilirsin.
+
+Mesafeli Sözleşmeler Yönetmeliği'ne göre müşterinin 14 günlük cayma hakkı var; satıcı, cayma bildirimi kendisine ulaştıktan sonra 14 gün içinde ödemeyi iade etmek zorunda. Bu not hukuki görüş değildir.
+
+Videoda iki adımda gösteriyorum:
+
+1. Her nedene bir düzeltme. İade formunda neden seçimini zorunlu yap, kayıtları haftada bir sınıfla. Beden uymadı için ölçü tablosu ve kalıp notu, görselden farklı için gün ışığında çekilmiş fotoğraf.
+2. İadeyi zorlaştırma. Zor iade bir sonraki siparişi kaybettirir ve yasal hakkı kısıtlamaya yaklaşır.
+
+Sonuç: iade nedenlrini bilen ve ürün sayfasını her hafta biraz daha iyileştiren bir mağaza.
+
+Yorumlara İADE yaz, iade nedeni analiz tablosunu DM'den göndereyim.
+
+İade sürecini birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#eticaret #musterideneyimi #iade #dijitalpazarlama
+```

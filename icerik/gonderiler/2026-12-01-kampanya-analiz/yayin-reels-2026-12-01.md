@@ -25,3 +25,25 @@ Yorumlara ANALİZ yaz, kampanya kâr analizi tablosunu DM'den göndereyim.
 
 #eticaret #yapayzeka #claude #analitik #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "analz" (doğrusu: analiz). v1 yukarıda duruyor.
+
+```
+Kampanyada ciro rekor kırdıysa asıl soru şu: kâr ne durumda?
+
+Videoda üç adımda gösteriyorum:
+
+1. Ürün başına katkı payını hesapla: net satıştan ürün maliyeti, kargo, komisyon ve o ürüne düşen reklam harcaması çıkınca kalan. En çok satan ürün, indirim ve reklam yüzünden para kaybettirmiş olabilir.
+2. Dört soru sor: hangi ürün zarar etti, kaç yeni müşteri geldi, iade oranı ne olacak, hangi kanal gerçekten kârlı?
+3. Ciro raporu değil, karar raporu yaz. Rapordaki her rakam bir kararla bitsin; yoksa analz sadece bir alkış listesi olur.
+
+Toplu ürün tablosunu Claude'a verince hesap bir saatte çıkar; müşteri verisine gerek yok. Kâr ancak 14 günlük cayma süresi bitince netleşir, aynı hesabı o zaman tekrarla.
+
+Yorumlara ANALİZ yaz, kampanya kâr analizi tablosunu DM'den göndereyim.
+
+Kendi kampanyanı birlikte çözümlemek istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#eticaret #analitik #yapayzeka #dijitalpazarlama
+```

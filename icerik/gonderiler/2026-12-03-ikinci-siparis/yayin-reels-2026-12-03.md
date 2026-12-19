@@ -26,3 +26,25 @@ Yorumlara İKİNCİ yaz, ikinci sipariş akışı şablonunu DM'den göndereyim.
 
 #eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama
 ```
+
+## Açıklama v2 (kendi sesli video için, 19 Aralık)
+
+Seslendirme v2 yapısıyla aynı. Tek yazım hatası: "müşteryi" (doğrusu: müşteriyi). v1 yukarıda duruyor.
+
+```
+Kampanya sana yeni müşteri getirdiyse, seni asıl büyütecek olan o müşterinin ikinci siparişi. Kampanyayla gelenlerin çoğu bir daha gelmiyor; ilk 45 gün belirleyici.
+
+Videoda üç adımda gösteriyorum:
+
+1. Her mesajın bir işi olsun. İzin vermiş müşteriye 7. gün kullanım ipucu, 21. gün tamamlayıcı ürünler, 45. gün yenileme ya da yeni sezon hatırlatması.
+2. İzin yoksa e-posta yok. Sipariş sayfasında tamamlayıcı ürün ve site ziyaretçilerine reklam kullan; izni sipariş sayfasında ya da kutudaki kartla iste, izin için e-posta veya SMS gönderilmez.
+3. Kutunun içi de bir kanal: bakım ipucu ve QR kodlu bir kart.
+
+Müşteri listesini reklam platformuna yükleyeceksen KVKK koşullarını kontrol et; bu not hukuki görüş değildir. Yeni müşteryi kazanmak bir kampanyanın işi, onu tutmak markanın karakterinin.
+
+Yorumlara İKİNCİ yaz, ikinci sipariş akışı şablonunu DM'den göndereyim.
+
+Mağazan için birlikte kurmak istersen DM'de "görüşme" yaz; birebir danışmanlık ve eğitim seçeneklerini ileteyim.
+
+#eticaret #musteriyonetimi #emailpazarlama #dijitalpazarlama
+```
